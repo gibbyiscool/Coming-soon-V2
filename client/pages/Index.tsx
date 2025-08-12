@@ -2,25 +2,45 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Mail, Code, Coffee, Users, Linkedin, Instagram, Youtube, ArrowRight } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
 
 export default function Index() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
 
-  const handleEmailSubmit = (e: React.FormEvent) => {
+  const handleEmailSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
       setStatus("error");
       return;
     }
+
     setStatus("sending");
-    
-    // Simulate API call
-    setTimeout(() => {
-      setStatus("success");
-      console.log("Email submitted:", email);
-    }, 600);
+
+    try {
+      const requestBody: EmailSignupRequest = { email };
+      const response = await fetch("/api/email-signup", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(requestBody),
+      });
+
+      const data: EmailSignupResponse = await response.json();
+
+      if (data.success) {
+        setStatus("success");
+        setEmail(""); // Clear the form on success
+      } else {
+        setStatus("error");
+        console.error("Email signup failed:", data.error);
+      }
+    } catch (error) {
+      setStatus("error");
+      console.error("Email signup error:", error);
+    }
   };
 
   return (
