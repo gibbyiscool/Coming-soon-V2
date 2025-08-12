@@ -10,3 +10,19 @@
 export interface DemoResponse {
   message: string;
 }
+
+/**
+ * Email signup request body
+ */
+export interface EmailSignupRequest {
+  email: string;
+}
+
+/**
+ * Email signup response
+ */
+export interface EmailSignupResponse {
+  success: boolean;
+  message: string;
+  error?: string;
+}
