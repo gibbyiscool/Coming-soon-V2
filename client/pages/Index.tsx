@@ -278,7 +278,7 @@ export default function Index() {
 
             {/* Social Media Icons */}
             <div className="text-center mb-8">
-              <p className="text-gray-100 dark:text-gray-200 font-inter mb-6 text-sm md:text-base drop-shadow-sm">
+              <p className="text-gray-700 dark:text-gray-200 font-inter mb-6 text-sm md:text-base drop-shadow-sm">
                 Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
               </p>
               <nav aria-label="Social media links">
