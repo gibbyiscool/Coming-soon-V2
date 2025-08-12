@@ -92,7 +92,7 @@ export default function Index() {
                 Innovation Starts with a Sip
               </h1>
               
-              <p className="mt-4 md:mt-6 text-gray-100 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
+              <p className="mt-4 md:mt-6 text-gray-700 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
                 A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
               </p>
 
