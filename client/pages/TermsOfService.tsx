@@ -170,7 +170,7 @@ export default function TermsOfService() {
               If something in these terms doesn't make sense, or if you have questions, just email us. We'll explain it in plain English without the legal jargon.
             </p>
             <p className="text-techbrew-teal font-inter mt-4">
-              legal@techbrew.cafe
+              legal@techbrewlab.com
             </p>
           </section>
 
