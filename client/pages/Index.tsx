@@ -129,7 +129,7 @@ export default function Index() {
                       </span>
                     </button>
                   </form>
-                  <p id="email-disclaimer" className="mt-2 text-xs text-gray-200 dark:text-gray-400 drop-shadow-sm">
+                  <p id="email-disclaimer" className="mt-2 text-xs text-gray-600 dark:text-gray-400 drop-shadow-sm">
                     By signing up, you agree to receive updates from TechBrew. We respect your privacy.
                   </p>
                 </div>
