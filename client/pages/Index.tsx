@@ -109,7 +109,7 @@ export default function Index() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="Enter your email for updates"
-                        className="w-full rounded-xl bg-white/20 dark:bg-gray-800/50 px-4 py-3 outline-none text-gray-900 dark:text-gray-100 placeholder-gray-700 dark:placeholder-gray-400 border border-white/20 dark:border-gray-600/30 focus:border-white/40 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
+                        className="w-full rounded-xl bg-white/20 dark:bg-gray-800/50 px-4 py-3 outline-none text-gray-900 dark:text-gray-100 placeholder-gray-700 dark:placeholder-gray-400 border border-white/30 dark:border-gray-600/30 focus:border-white/40 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
                         aria-label="Email address"
                         aria-describedby="email-disclaimer"
                       />
@@ -129,7 +129,7 @@ export default function Index() {
                       </span>
                     </button>
                   </form>
-                  <p id="email-disclaimer" className="mt-2 text-xs text-white/80 dark:text-gray-400 drop-shadow-sm">
+                  <p id="email-disclaimer" className="mt-2 text-xs text-white/95 dark:text-gray-400 drop-shadow-sm">
                     By signing up, you agree to receive updates from TechBrew. We respect your privacy.
                   </p>
                 </div>
@@ -177,7 +177,7 @@ export default function Index() {
           <div className="grid md:grid-cols-3 gap-6 md:gap-8" role="list">
             {/* Card 1 */}
             <div 
-              className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
+              className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/30 dark:border-gray-600/50 hover:bg-white/25 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
               <div className="bg-techbrew-orange/20 dark:bg-techbrew-orange/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
@@ -186,14 +186,14 @@ export default function Index() {
               <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
                 Specialty Coffee & Snacks
               </h3>
-              <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-white/95 dark:text-gray-300 font-inter text-sm md:text-base">
                 Fuel your day with craft coffee, protein shakes, and fresh bites.
               </p>
             </div>
             
             {/* Card 2 */}
             <div 
-              className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
+              className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/30 dark:border-gray-600/50 hover:bg-white/25 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
               <div className="bg-techbrew-teal/20 dark:bg-techbrew-teal/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
@@ -202,14 +202,14 @@ export default function Index() {
               <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
                 Collaborative Tech Workspace
               </h3>
-              <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-white/95 dark:text-gray-300 font-inter text-sm md:text-base">
                 From gaming rigs to solder stations, we've got your creative workflow covered.
               </p>
             </div>
             
             {/* Card 3 */}
             <div 
-              className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
+              className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/30 dark:border-gray-600/50 hover:bg-white/25 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
               <div className="bg-techbrew-purple/20 dark:bg-techbrew-purple/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
@@ -218,7 +218,7 @@ export default function Index() {
               <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
                 Events & Community
               </h3>
-              <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-white/95 dark:text-gray-300 font-inter text-sm md:text-base">
                 Coding nights, game tournaments, and networking meetups.
               </p>
             </div>
@@ -230,7 +230,7 @@ export default function Index() {
       {/* Investor Section - Near Footer */}
       <section className="relative py-12 md:py-16 px-4" aria-label="Investor information">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
+          <div className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/30 dark:border-gray-600/50">
             <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-4 drop-shadow-lg">
                 Investment Opportunities
@@ -264,7 +264,7 @@ export default function Index() {
       {/* Footer - More Compact */}
       <footer className="relative py-12 md:py-16 px-4" role="contentinfo">
         <div className="max-w-6xl mx-auto">
-          <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
+          <div className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/30 dark:border-gray-600/50">
             {/* Logo */}
             <div className="text-center mb-8">
               <div className="flex items-center justify-center mb-4">
@@ -288,7 +288,7 @@ export default function Index() {
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/20 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on LinkedIn"
                   >
                     <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
@@ -298,7 +298,7 @@ export default function Index() {
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/20 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on YouTube"
                   >
                     <Youtube className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
@@ -308,7 +308,7 @@ export default function Index() {
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/20 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on Instagram"
                   >
                     <Instagram className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
@@ -318,7 +318,7 @@ export default function Index() {
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/20 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on TikTok"
                   >
                     <div className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200 flex items-center justify-center">
@@ -332,22 +332,22 @@ export default function Index() {
             </div>
 
             {/* Quick Links */}
-            <nav aria-label="Footer links" className="border-t border-white/20 dark:border-gray-600/50 pt-6">
+            <nav aria-label="Footer links" className="border-t border-white/30 dark:border-gray-600/50 pt-6">
               <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-6">
                 <Link to="/privacy" className="text-white/90 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1 drop-shadow-sm">
                   Privacy Policy
                 </Link>
-                <Link to="/terms" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link to="/terms" className="text-white/95 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
                   Terms of Service
                 </Link>
-                <Link to="https://invest.techbrewlab.com" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link to="https://invest.techbrewlab.com" className="text-white/95 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
                   Investor Portal
                 </Link>
               </div>
             </nav>
 
             {/* Legal Disclaimer */}
-            <div className="text-center text-xs md:text-sm text-white/80 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
+            <div className="text-center text-xs md:text-sm text-white/95 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
               <p>
                 © 2025 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
               </p>
