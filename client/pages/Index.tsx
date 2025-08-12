@@ -126,7 +126,7 @@ export default function Index() {
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
                       <Coffee className="h-6 w-6 text-techbrew-teal" />
                     </div>
-                    <h3 className="text-lg font-semibold font-poppins">Now Brewing Soon</h3>
+                    <h3 className="text-lg font-semibold font-poppins">Brewing Soon</h3>
                   </div>
                   <p className="mt-3 text-white/80 dark:text-gray-300 font-inter">
                     Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
