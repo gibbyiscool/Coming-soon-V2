@@ -1,12 +1,23 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Mail, Code, Coffee, Users, Linkedin, Instagram, Youtube, ArrowRight } from "lucide-react";
+import {
+  Mail,
+  Code,
+  Coffee,
+  Users,
+  Linkedin,
+  Instagram,
+  Youtube,
+  ArrowRight,
+} from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
 
 export default function Index() {
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [status, setStatus] = useState<
+    "idle" | "sending" | "success" | "error"
+  >("idle");
   const [message, setMessage] = useState("");
 
   const handleEmailSubmit = async (e: React.FormEvent) => {
@@ -52,21 +63,60 @@ export default function Index() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-gray-100 dark:from-gray-900 dark:via-gray-800/90 dark:to-gray-800 transition-colors duration-300 relative overflow-hidden">
       {/* Global Animated particles background */}
-      <div className="fixed inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <div className="absolute w-96 h-96 bg-techbrew-purple/25 dark:bg-techbrew-purple/20 rounded-full blur-3xl particle-slow-pulse particle-float-h -top-48 -left-48" style={{animationDelay: '0s, 1s'}}></div>
-        <div className="absolute w-64 h-64 bg-techbrew-teal/25 dark:bg-techbrew-teal/20 rounded-full blur-2xl particle-slow-pulse particle-float-v top-1/3 right-0" style={{animationDelay: '1s, 2s'}}></div>
-        <div className="absolute w-80 h-80 bg-techbrew-orange/25 dark:bg-techbrew-orange/20 rounded-full blur-3xl particle-slow-pulse particle-float-d bottom-0 left-1/3" style={{animationDelay: '0.5s, 1.5s'}}></div>
-        <div className="absolute w-72 h-72 bg-techbrew-purple/20 dark:bg-techbrew-purple/15 rounded-full blur-2xl particle-slow-pulse particle-float-c top-2/3 left-0" style={{animationDelay: '2s, 3s'}}></div>
-        <div className="absolute w-60 h-60 bg-techbrew-teal/20 dark:bg-techbrew-teal/15 rounded-full blur-3xl particle-slow-pulse particle-float-h bottom-1/4 right-1/4" style={{animationDelay: '3s, 4s'}}></div>
-        <div className="absolute w-88 h-88 bg-techbrew-orange/20 dark:bg-techbrew-orange/15 rounded-full blur-3xl particle-slow-pulse particle-float-v top-3/4 right-0" style={{animationDelay: '1.5s, 0.5s'}}></div>
+      <div
+        className="fixed inset-0 overflow-hidden pointer-events-none"
+        aria-hidden="true"
+      >
+        <div
+          className="absolute w-96 h-96 bg-techbrew-purple/25 dark:bg-techbrew-purple/20 rounded-full blur-3xl particle-slow-pulse particle-float-h -top-48 -left-48"
+          style={{ animationDelay: "0s, 1s" }}
+        ></div>
+        <div
+          className="absolute w-64 h-64 bg-techbrew-teal/25 dark:bg-techbrew-teal/20 rounded-full blur-2xl particle-slow-pulse particle-float-v top-1/3 right-0"
+          style={{ animationDelay: "1s, 2s" }}
+        ></div>
+        <div
+          className="absolute w-80 h-80 bg-techbrew-orange/25 dark:bg-techbrew-orange/20 rounded-full blur-3xl particle-slow-pulse particle-float-d bottom-0 left-1/3"
+          style={{ animationDelay: "0.5s, 1.5s" }}
+        ></div>
+        <div
+          className="absolute w-72 h-72 bg-techbrew-purple/20 dark:bg-techbrew-purple/15 rounded-full blur-2xl particle-slow-pulse particle-float-c top-2/3 left-0"
+          style={{ animationDelay: "2s, 3s" }}
+        ></div>
+        <div
+          className="absolute w-60 h-60 bg-techbrew-teal/20 dark:bg-techbrew-teal/15 rounded-full blur-3xl particle-slow-pulse particle-float-h bottom-1/4 right-1/4"
+          style={{ animationDelay: "3s, 4s" }}
+        ></div>
+        <div
+          className="absolute w-88 h-88 bg-techbrew-orange/20 dark:bg-techbrew-orange/15 rounded-full blur-3xl particle-slow-pulse particle-float-v top-3/4 right-0"
+          style={{ animationDelay: "1.5s, 0.5s" }}
+        ></div>
 
         {/* Additional particles for more color */}
-        <div className="absolute w-52 h-52 bg-techbrew-teal/15 dark:bg-techbrew-teal/10 rounded-full blur-2xl particle-slow-pulse particle-float-d top-1/2 left-1/4" style={{animationDelay: '4s, 2.5s'}}></div>
-        <div className="absolute w-44 h-44 bg-techbrew-purple/15 dark:bg-techbrew-purple/10 rounded-full blur-xl particle-slow-pulse particle-float-c bottom-1/3 right-1/3" style={{animationDelay: '3.5s, 5s'}}></div>
-        <div className="absolute w-68 h-68 bg-techbrew-orange/12 dark:bg-techbrew-orange/8 rounded-full blur-2xl particle-slow-pulse particle-float-h top-1/4 right-1/2" style={{animationDelay: '2.5s, 3.5s'}}></div>
-        <div className="absolute w-36 h-36 bg-techbrew-teal/18 dark:bg-techbrew-teal/12 rounded-full blur-xl particle-slow-pulse particle-float-v bottom-2/3 left-1/2" style={{animationDelay: '5s, 1s'}}></div>
-        <div className="absolute w-56 h-56 bg-techbrew-purple/12 dark:bg-techbrew-purple/8 rounded-full blur-2xl particle-slow-pulse particle-float-d top-3/5 right-1/5" style={{animationDelay: '4.5s, 6s'}}></div>
-        <div className="absolute w-48 h-48 bg-techbrew-orange/15 dark:bg-techbrew-orange/10 rounded-full blur-xl particle-slow-pulse particle-float-c bottom-1/5 left-3/4" style={{animationDelay: '6s, 4s'}}></div>
+        <div
+          className="absolute w-52 h-52 bg-techbrew-teal/15 dark:bg-techbrew-teal/10 rounded-full blur-2xl particle-slow-pulse particle-float-d top-1/2 left-1/4"
+          style={{ animationDelay: "4s, 2.5s" }}
+        ></div>
+        <div
+          className="absolute w-44 h-44 bg-techbrew-purple/15 dark:bg-techbrew-purple/10 rounded-full blur-xl particle-slow-pulse particle-float-c bottom-1/3 right-1/3"
+          style={{ animationDelay: "3.5s, 5s" }}
+        ></div>
+        <div
+          className="absolute w-68 h-68 bg-techbrew-orange/12 dark:bg-techbrew-orange/8 rounded-full blur-2xl particle-slow-pulse particle-float-h top-1/4 right-1/2"
+          style={{ animationDelay: "2.5s, 3.5s" }}
+        ></div>
+        <div
+          className="absolute w-36 h-36 bg-techbrew-teal/18 dark:bg-techbrew-teal/12 rounded-full blur-xl particle-slow-pulse particle-float-v bottom-2/3 left-1/2"
+          style={{ animationDelay: "5s, 1s" }}
+        ></div>
+        <div
+          className="absolute w-56 h-56 bg-techbrew-purple/12 dark:bg-techbrew-purple/8 rounded-full blur-2xl particle-slow-pulse particle-float-d top-3/5 right-1/5"
+          style={{ animationDelay: "4.5s, 6s" }}
+        ></div>
+        <div
+          className="absolute w-48 h-48 bg-techbrew-orange/15 dark:bg-techbrew-orange/10 rounded-full blur-xl particle-slow-pulse particle-float-c bottom-1/5 left-3/4"
+          style={{ animationDelay: "6s, 4s" }}
+        ></div>
       </div>
 
       {/* Theme Toggle */}
@@ -81,8 +131,10 @@ export default function Index() {
       </a>
 
       {/* Hero Section with Logo */}
-      <section className="relative pt-28 md:pt-36 pb-14 md:pb-20 px-4" aria-label="Hero section">
-        
+      <section
+        className="relative pt-28 md:pt-36 pb-14 md:pb-20 px-4"
+        aria-label="Hero section"
+      >
         <div className="relative z-10 max-w-6xl mx-auto" id="main-content">
           {/* Logo */}
           <div className="mb-8 flex items-center gap-3 animate-in fade-in slide-in-from-top-2 duration-500">
@@ -99,17 +151,25 @@ export default function Index() {
               <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
                 Innovation Starts with a Sip
               </h1>
-              
+
               <p className="mt-4 md:mt-6 text-gray-700 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
-                A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
+                A collaborative space for IT pros, gamers, and digital creators
+                to connect, code, and caffeinate.
               </p>
 
               <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
                 {/* Email Signup Form with Glass Panel */}
                 <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-gray-200/60 dark:border-gray-600/50 shadow-lg">
-                  <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-3" role="form" aria-label="Email newsletter signup">
+                  <form
+                    onSubmit={handleEmailSubmit}
+                    className="flex flex-col sm:flex-row gap-3"
+                    role="form"
+                    aria-label="Email newsletter signup"
+                  >
                     <div className="flex-1">
-                      <label htmlFor="email-input" className="sr-only">Email address for updates</label>
+                      <label htmlFor="email-input" className="sr-only">
+                        Email address for updates
+                      </label>
                       <input
                         id="email-input"
                         type="email"
@@ -128,27 +188,38 @@ export default function Index() {
                       className="relative inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold text-white transition focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent disabled:opacity-60 transform hover:scale-105"
                       style={{ background: "#7A4AFF" }}
                     >
-                      <span 
-                        className="absolute inset-0 rounded-xl" 
-                        style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }} 
+                      <span
+                        className="absolute inset-0 rounded-xl"
+                        style={{
+                          boxShadow: "0 8px 24px rgba(122,74,255,0.35)",
+                        }}
                       />
                       <span className="relative">
-                        {status === "success" ? "You're on the list" : status === "sending" ? "Adding…" : "Keep Me Posted"}
+                        {status === "success"
+                          ? "You're on the list"
+                          : status === "sending"
+                            ? "Adding…"
+                            : "Keep Me Posted"}
                       </span>
                     </button>
                   </form>
-                  <p id="email-disclaimer" className="mt-2 text-xs text-gray-600 dark:text-gray-400 drop-shadow-sm">
-                    By signing up, you agree to receive updates from TechBrew. We respect your privacy.
+                  <p
+                    id="email-disclaimer"
+                    className="mt-2 text-xs text-gray-600 dark:text-gray-400 drop-shadow-sm"
+                  >
+                    By signing up, you agree to receive updates from TechBrew.
+                    We respect your privacy.
                   </p>
                 </div>
 
-
                 {(status === "error" || status === "success") && message && (
-                  <p className={`mt-3 text-sm ${
-                    status === "error"
-                      ? "text-red-300 dark:text-red-400"
-                      : "text-green-300 dark:text-green-400"
-                  }`}>
+                  <p
+                    className={`mt-3 text-sm ${
+                      status === "error"
+                        ? "text-red-300 dark:text-red-400"
+                        : "text-green-300 dark:text-green-400"
+                    }`}
+                  >
                     {message}
                   </p>
                 )}
@@ -163,10 +234,13 @@ export default function Index() {
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
                       <Coffee className="h-6 w-6 text-techbrew-teal" />
                     </div>
-                    <h3 className="text-lg font-semibold font-poppins">Brewing Soon</h3>
+                    <h3 className="text-lg font-semibold font-poppins">
+                      Brewing Soon
+                    </h3>
                   </div>
                   <p className="mt-3 text-gray-700 dark:text-gray-300 font-inter drop-shadow-sm">
-                    Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
+                    Minimal fluff. Maximum signal. Clean design, powerful
+                    workstations, and events worth showing up for.
                   </p>
                 </div>
               </div>
@@ -176,51 +250,65 @@ export default function Index() {
       </section>
 
       {/* What We're Brewing Section - More Compact */}
-      <section className="relative py-12 md:py-16 px-4" aria-label="Our services">
+      <section
+        className="relative py-12 md:py-16 px-4"
+        aria-label="Our services"
+      >
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-12 text-center drop-shadow-lg">
             What We're Brewing
           </h2>
-          
+
           <div className="grid md:grid-cols-3 gap-6 md:gap-8" role="list">
             {/* Card 1 */}
             <div
               className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
-              <div className="bg-techbrew-orange/20 dark:bg-techbrew-orange/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+              <div
+                className="bg-techbrew-orange/20 dark:bg-techbrew-orange/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6"
+                aria-hidden="true"
+              >
                 <Coffee className="w-7 h-7 md:w-8 md:h-8 text-techbrew-orange" />
               </div>
               <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
                 Specialty Coffee & Snacks
               </h3>
               <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
-                Fuel your day with craft coffee, protein shakes, and fresh bites.
+                Fuel your day with craft coffee, protein shakes, and fresh
+                bites.
               </p>
             </div>
-            
+
             {/* Card 2 */}
             <div
               className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
-              <div className="bg-techbrew-teal/20 dark:bg-techbrew-teal/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+              <div
+                className="bg-techbrew-teal/20 dark:bg-techbrew-teal/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6"
+                aria-hidden="true"
+              >
                 <Code className="w-7 h-7 md:w-8 md:h-8 text-techbrew-teal" />
               </div>
               <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
                 Collaborative Tech Workspace
               </h3>
               <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
-                From gaming rigs to solder stations, we've got your creative workflow covered.
+                From gaming rigs to solder stations, we've got your creative
+                workflow covered.
               </p>
             </div>
-            
+
             {/* Card 3 */}
             <div
               className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
-              <div className="bg-techbrew-purple/20 dark:bg-techbrew-purple/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+              <div
+                className="bg-techbrew-purple/20 dark:bg-techbrew-purple/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6"
+                aria-hidden="true"
+              >
                 <Users className="w-7 h-7 md:w-8 md:h-8 text-techbrew-purple" />
               </div>
               <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
@@ -234,9 +322,11 @@ export default function Index() {
         </div>
       </section>
 
-
       {/* Investor Section - Near Footer */}
-      <section className="relative py-12 md:py-16 px-4" aria-label="Investor information">
+      <section
+        className="relative py-12 md:py-16 px-4"
+        aria-label="Investor information"
+      >
         <div className="max-w-4xl mx-auto">
           <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-gray-200/60 dark:border-gray-600/50">
             <div className="text-center mb-8">
@@ -244,7 +334,9 @@ export default function Index() {
                 Investment Opportunities
               </h2>
               <p className="text-lg text-gray-700 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
-                Interested in being part of Nashville's next great tech space? We're exploring investment opportunities with qualified partners.
+                Interested in being part of Nashville's next great tech space?
+                We're exploring investment opportunities with qualified
+                partners.
               </p>
             </div>
 
@@ -262,7 +354,15 @@ export default function Index() {
             {/* Investment Disclaimer */}
             <div className="bg-techbrew-orange/5 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/20 dark:border-techbrew-orange/40">
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
-                <strong className="text-gray-900 dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
+                <strong className="text-gray-900 dark:text-gray-100">
+                  Investment Disclaimer:
+                </strong>{" "}
+                TechBrew is a privately held startup. The information provided
+                on this site is for general informational purposes only and does
+                not constitute an offer to sell or a solicitation of an offer to
+                buy any securities. Investment opportunities are available only
+                to qualified investors through our secure investor portal. All
+                investments involve risk, including potential loss of principal.
               </p>
             </div>
           </div>
@@ -287,7 +387,8 @@ export default function Index() {
             {/* Social Media Icons */}
             <div className="text-center mb-8">
               <p className="text-gray-700 dark:text-gray-200 font-inter mb-6 text-sm md:text-base drop-shadow-sm">
-                Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
+                Follow us for sneak peeks and behind-the-scenes updates as we
+                build Nashville's tech café.
               </p>
               <nav aria-label="Social media links">
                 <div className="flex justify-center gap-4 md:gap-6" role="list">
@@ -330,8 +431,12 @@ export default function Index() {
                     aria-label="Follow us on TikTok"
                   >
                     <div className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200 flex items-center justify-center">
-                      <svg viewBox="0 0 24 24" fill="currentColor" className="w-full h-full">
-                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        className="w-full h-full"
+                      >
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
                       </svg>
                     </div>
                   </a>
@@ -340,15 +445,27 @@ export default function Index() {
             </div>
 
             {/* Quick Links */}
-            <nav aria-label="Footer links" className="border-t border-gray-300/50 dark:border-gray-600/50 pt-6">
+            <nav
+              aria-label="Footer links"
+              className="border-t border-gray-300/50 dark:border-gray-600/50 pt-6"
+            >
               <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-6">
-                <Link to="/privacy" className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1 drop-shadow-sm">
+                <Link
+                  to="/privacy"
+                  className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1 drop-shadow-sm"
+                >
                   Privacy Policy
                 </Link>
-                <Link to="/terms" className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link
+                  to="/terms"
+                  className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
+                >
                   Terms of Service
                 </Link>
-                <Link to="https://invest.techbrewlab.com" className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link
+                  to="https://invest.techbrewlab.com"
+                  className="text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
+                >
                   Investor Portal
                 </Link>
               </div>
@@ -357,7 +474,8 @@ export default function Index() {
             {/* Legal Disclaimer */}
             <div className="text-center text-xs md:text-sm text-gray-600 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
               <p>
-                © 2025 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
+                © 2025 TechBrew. All rights reserved. TechBrew is a privately
+                held startup based in Nashville, Tennessee.
               </p>
             </div>
           </div>

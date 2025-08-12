@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -97,7 +97,8 @@
 
 /* Custom particle animations */
 @keyframes slow-pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0.4;
     transform: scale(1);
   }
@@ -108,7 +109,8 @@
 }
 
 @keyframes float-horizontal {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateX(0px);
   }
   50% {
@@ -117,7 +119,8 @@
 }
 
 @keyframes float-vertical {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0px);
   }
   50% {
@@ -126,7 +129,8 @@
 }
 
 @keyframes float-diagonal {
-  0%, 100% {
+  0%,
+  100% {
     transform: translate(0px, 0px);
   }
   50% {

@@ -62,7 +62,10 @@ export const handleEmailSignup: RequestHandler = async (req, res) => {
     // Handle Mailjet API errors
     if (error && typeof error === "object" && "statusCode" in error) {
       const mailjetError = error as any;
-      const errorMessage = mailjetError.ErrorMessage || mailjetError.originalMessage || "Unknown error";
+      const errorMessage =
+        mailjetError.ErrorMessage ||
+        mailjetError.originalMessage ||
+        "Unknown error";
 
       console.error("Mailjet API error details:", {
         statusCode: mailjetError.statusCode,
@@ -71,10 +74,12 @@ export const handleEmailSignup: RequestHandler = async (req, res) => {
       });
 
       // Only treat specific duplicate contact errors as success
-      if (mailjetError.statusCode === 400 &&
-          (errorMessage.includes("already exists") ||
-           errorMessage.includes("duplicate") ||
-           errorMessage.includes("Contact already in list"))) {
+      if (
+        mailjetError.statusCode === 400 &&
+        (errorMessage.includes("already exists") ||
+          errorMessage.includes("duplicate") ||
+          errorMessage.includes("Contact already in list"))
+      ) {
         return res.json({
           success: true,
           message: "You're already signed up for updates!",
