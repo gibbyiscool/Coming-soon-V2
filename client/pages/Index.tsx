@@ -332,7 +332,7 @@ export default function Index() {
             </div>
 
             {/* Quick Links */}
-            <nav aria-label="Footer links" className="border-t border-gray-600/30 dark:border-gray-600/50 pt-6">
+            <nav aria-label="Footer links" className="border-t border-gray-300/50 dark:border-gray-600/50 pt-6">
               <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-6">
                 <Link to="/privacy" className="text-gray-100 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1 drop-shadow-sm">
                   Privacy Policy
