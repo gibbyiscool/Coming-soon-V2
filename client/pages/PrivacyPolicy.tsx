@@ -322,7 +322,7 @@ export default function PrivacyPolicy() {
                   🚀 How to Exercise Your Rights:
                 </h4>
                 <div className="space-y-2 text-sm">
-                  <p>• Email us at <span className="text-techbrew-teal font-semibold">privacy@techbrew.cafe</span></p>
+                  <p>• Email us at <span className="text-techbrew-teal font-semibold">privacy@techbrewlab.com</span></p>
                   <p>• Response time: Within 30 days (usually much faster)</p>
                 </div>
               </div>
