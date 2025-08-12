@@ -88,17 +88,17 @@ export default function Index() {
           <div className="grid gap-8 md:grid-cols-12 md:gap-10 items-center">
             {/* Left Side - Main Content */}
             <div className="md:col-span-7">
-              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-white dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75">
+              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-white dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
                 Innovation Starts with a Sip
               </h1>
               
-              <p className="mt-4 md:mt-6 text-white/90 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150">
+              <p className="mt-4 md:mt-6 text-white/95 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
                 A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
               </p>
 
               <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
                 {/* Email Signup Form with Glass Panel */}
-                <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-white/20 dark:border-gray-600/50">
+                <div className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-white/30 dark:border-gray-600/50 shadow-lg">
                   <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-3" role="form" aria-label="Email newsletter signup">
                     <div className="flex-1">
                       <label htmlFor="email-input" className="sr-only">Email address for updates</label>
@@ -109,7 +109,7 @@ export default function Index() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="Enter your email for updates"
-                        className="w-full rounded-xl bg-white/[0.06] dark:bg-gray-800/50 px-4 py-3 outline-none text-white dark:text-gray-100 placeholder-white/60 dark:placeholder-gray-400 border border-white/10 dark:border-gray-600/30 focus:border-white/30 dark:focus:border-techbrew-teal/50 transition-all duration-200"
+                        className="w-full rounded-xl bg-white/20 dark:bg-gray-800/50 px-4 py-3 outline-none text-gray-900 dark:text-gray-100 placeholder-gray-700 dark:placeholder-gray-400 border border-white/20 dark:border-gray-600/30 focus:border-white/40 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
                         aria-label="Email address"
                         aria-describedby="email-disclaimer"
                       />
@@ -129,7 +129,7 @@ export default function Index() {
                       </span>
                     </button>
                   </form>
-                  <p id="email-disclaimer" className="mt-2 text-xs text-white/70 dark:text-gray-400">
+                  <p id="email-disclaimer" className="mt-2 text-xs text-white/80 dark:text-gray-400 drop-shadow-sm">
                     By signing up, you agree to receive updates from TechBrew. We respect your privacy.
                   </p>
                 </div>
@@ -150,14 +150,14 @@ export default function Index() {
             {/* Right Side - Now Brewing Soon Card */}
             <div className="md:col-span-5">
               <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-150">
-                <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300">
-                  <div className="flex items-center gap-3 text-white/90 dark:text-gray-200">
+                <div className="bg-white/20 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/30 dark:border-gray-600/50 hover:bg-white/25 dark:hover:bg-gray-700/40 transition-all duration-300 shadow-lg">
+                  <div className="flex items-center gap-3 text-white dark:text-gray-200">
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
                       <Coffee className="h-6 w-6 text-techbrew-teal" />
                     </div>
                     <h3 className="text-lg font-semibold font-poppins">Brewing Soon</h3>
                   </div>
-                  <p className="mt-3 text-white/80 dark:text-gray-300 font-inter">
+                  <p className="mt-3 text-white/95 dark:text-gray-300 font-inter drop-shadow-sm">
                     Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
                   </p>
                 </div>
@@ -170,7 +170,7 @@ export default function Index() {
       {/* What We're Brewing Section - More Compact */}
       <section className="relative py-12 md:py-16 px-4" aria-label="Our services">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center drop-shadow-lg">
             What We're Brewing
           </h2>
           
@@ -232,10 +232,10 @@ export default function Index() {
         <div className="max-w-4xl mx-auto">
           <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
             <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
+              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-4 drop-shadow-lg">
                 Investment Opportunities
               </h2>
-              <p className="text-lg text-white/90 dark:text-gray-200 font-inter max-w-2xl mx-auto">
+              <p className="text-lg text-white/95 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
                 Interested in being part of Nashville's next great tech space? We're exploring investment opportunities with qualified partners.
               </p>
             </div>
@@ -253,7 +253,7 @@ export default function Index() {
 
             {/* Investment Disclaimer */}
             <div className="bg-techbrew-orange/10 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/30 dark:border-techbrew-orange/40">
-              <p className="text-sm text-white/80 dark:text-gray-300 font-inter leading-relaxed text-center">
+              <p className="text-sm text-white/90 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
                 <strong className="text-white dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
               </p>
             </div>
@@ -278,7 +278,7 @@ export default function Index() {
 
             {/* Social Media Icons */}
             <div className="text-center mb-8">
-              <p className="text-white/90 dark:text-gray-200 font-inter mb-6 text-sm md:text-base">
+              <p className="text-white/95 dark:text-gray-200 font-inter mb-6 text-sm md:text-base drop-shadow-sm">
                 Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
               </p>
               <nav aria-label="Social media links">
@@ -334,7 +334,7 @@ export default function Index() {
             {/* Quick Links */}
             <nav aria-label="Footer links" className="border-t border-white/20 dark:border-gray-600/50 pt-6">
               <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-6">
-                <Link to="/privacy" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link to="/privacy" className="text-white/90 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1 drop-shadow-sm">
                   Privacy Policy
                 </Link>
                 <Link to="/terms" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
@@ -347,7 +347,7 @@ export default function Index() {
             </nav>
 
             {/* Legal Disclaimer */}
-            <div className="text-center text-xs md:text-sm text-white/70 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed">
+            <div className="text-center text-xs md:text-sm text-white/80 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
               <p>
                 © 2025 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
               </p>
