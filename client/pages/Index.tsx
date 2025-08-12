@@ -213,7 +213,7 @@ export default function Index() {
 
             <div className="text-center mb-6">
               <Link
-                to="https:\\invest.techbrewlab.com "
+                to="https://invest.techbrewlab.com"
                 className="inline-flex items-center gap-2 px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
                 aria-label="Request access to investor portal"
               >
@@ -258,32 +258,40 @@ export default function Index() {
               <nav aria-label="Social media links">
                 <div className="flex justify-center gap-4 md:gap-6" role="list">
                   <a
-                    href="#"
+                    href="https://linkedin.com/company/techbrew"
                     role="listitem"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on LinkedIn"
                   >
                     <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
                   </a>
                   <a
-                    href="#"
+                    href="https://youtube.com/@techbrew"
                     role="listitem"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on YouTube"
                   >
                     <Youtube className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
                   </a>
                   <a
-                    href="#"
+                    href="https://instagram.com/techbrew"
                     role="listitem"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on Instagram"
                   >
                     <Instagram className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
                   </a>
                   <a
-                    href="#"
+                    href="https://tiktok.com/@techbrew"
                     role="listitem"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on TikTok"
                   >
