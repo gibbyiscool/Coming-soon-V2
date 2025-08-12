@@ -88,7 +88,7 @@ export default function Index() {
           <div className="grid gap-8 md:grid-cols-12 md:gap-10 items-center">
             {/* Left Side - Main Content */}
             <div className="md:col-span-7">
-              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-white dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
+              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
                 Innovation Starts with a Sip
               </h1>
               
