@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Mail, Code, Coffee, Users, Linkedin, Instagram, Twitter, ArrowRight } from "lucide-react";
+import { Mail, Code, Coffee, Users, Linkedin, Instagram, Youtube, ArrowRight } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export default function Index() {
@@ -109,20 +109,6 @@ export default function Index() {
                   </p>
                 </div>
 
-                {/* Investor Access with Disclaimer */}
-                <div className="mt-4">
-                  <Link 
-                    to="/investor"
-                    className="inline-flex items-center gap-2 rounded-xl px-4 py-3 font-medium font-inter transition-all duration-200 border-2 hover:bg-techbrew-orange hover:text-white transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
-                    style={{ color: "#EFA735", borderColor: "#EFA735" }}
-                  >
-                    <span>Request Investor Access</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <p className="mt-2 text-xs text-white/75 dark:text-gray-400 max-w-xl font-inter">
-                    TechBrew is a privately held startup. The information on this site is for general purposes only and is not an offer to sell or a solicitation to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal.
-                  </p>
-                </div>
 
                 {status === "error" && (
                   <p className="mt-3 text-sm text-red-300 dark:text-red-400">
@@ -211,77 +197,127 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Join the Community Section - More Compact */}
-      <section className="py-12 md:py-16 px-4" aria-label="Social media and community">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-6 md:mb-8">
-            Join the Community
-          </h2>
-          
-          <p className="text-lg md:text-xl text-white/90 dark:text-gray-200 font-inter mb-8 md:mb-12 max-w-2xl mx-auto">
-            Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
-          </p>
-          
-          {/* Social Media Icons */}
-          <nav aria-label="Social media links">
-            <div className="flex justify-center gap-6 md:gap-8" role="list">
-              <a 
-                href="#"
-                role="listitem"
-                className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
-                aria-label="Follow us on LinkedIn"
-              >
-                <Linkedin className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
-              </a>
-              <a 
-                href="#"
-                role="listitem" 
-                className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
-                aria-label="Follow us on Instagram"
-              >
-                <Instagram className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
-              </a>
-              <a 
-                href="#"
-                role="listitem"
-                className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
-                aria-label="Follow us on Twitter"
-              >
-                <Twitter className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
-              </a>
+
+      {/* Investor Section - Near Footer */}
+      <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Investor information">
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
+            <div className="text-center mb-8">
+              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
+                Investment Opportunities
+              </h2>
+              <p className="text-lg text-white/90 dark:text-gray-200 font-inter max-w-2xl mx-auto">
+                Interested in being part of Nashville's next great tech space? We're exploring investment opportunities with qualified partners.
+              </p>
             </div>
-          </nav>
+
+            <div className="text-center mb-6">
+              <Link
+                to="/investor"
+                className="inline-flex items-center gap-2 px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
+                aria-label="Request access to investor portal"
+              >
+                Request Investor Access
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+
+            {/* Investment Disclaimer */}
+            <div className="bg-techbrew-orange/10 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/30 dark:border-techbrew-orange/40">
+              <p className="text-sm text-white/80 dark:text-gray-300 font-inter leading-relaxed text-center">
+                <strong className="text-white dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Footer - More Compact */}
-      <footer className="py-12 md:py-16 px-4 bg-black/20 dark:bg-gray-900/80 backdrop-blur-sm" role="contentinfo">
+      <footer className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" role="contentinfo">
         <div className="max-w-6xl mx-auto">
-          {/* Logo */}
-          <div className="text-center mb-6 md:mb-8">
-            <span className="text-xl md:text-2xl font-poppins font-bold text-white dark:text-gray-100">TechBrew</span>
-          </div>
-          
-          {/* Quick Links */}
-          <nav aria-label="Footer links">
-            <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-8 md:mb-12">
-              <Link to="/privacy" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
-                Privacy Policy
-              </Link>
-              <Link to="/terms" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
-                Terms of Service
-              </Link>
-              <Link to="/investor" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
-                Investor Portal
-              </Link>
+          <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
+            {/* Logo */}
+            <div className="text-center mb-8">
+              <div className="flex items-center justify-center gap-3 mb-4">
+                <div
+                  className="h-10 w-10 rounded-xl bg-white/90 dark:bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20"
+                  role="img"
+                  aria-label="TechBrew logo"
+                >
+                  <span className="text-lg font-poppins font-bold text-gray-800 dark:text-white" aria-hidden="true">TB</span>
+                </div>
+                <span className="text-xl md:text-2xl font-poppins font-bold text-white dark:text-gray-100">TechBrew</span>
+              </div>
             </div>
-          </nav>
-          
-          {/* Legal Disclaimer */}
-          <div className="text-center text-xs md:text-sm text-white/70 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed">
-            <p>
-              © 2024 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
-            </p>
+
+            {/* Social Media Icons */}
+            <div className="text-center mb-8">
+              <p className="text-white/90 dark:text-gray-200 font-inter mb-6 text-sm md:text-base">
+                Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
+              </p>
+              <nav aria-label="Social media links">
+                <div className="flex justify-center gap-4 md:gap-6" role="list">
+                  <a
+                    href="#"
+                    role="listitem"
+                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    aria-label="Follow us on LinkedIn"
+                  >
+                    <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                  </a>
+                  <a
+                    href="#"
+                    role="listitem"
+                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    aria-label="Follow us on YouTube"
+                  >
+                    <Youtube className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                  </a>
+                  <a
+                    href="#"
+                    role="listitem"
+                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    aria-label="Follow us on Instagram"
+                  >
+                    <Instagram className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                  </a>
+                  <a
+                    href="#"
+                    role="listitem"
+                    className="bg-white/10 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    aria-label="Follow us on TikTok"
+                  >
+                    <div className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200 flex items-center justify-center">
+                      <svg viewBox="0 0 24 24" fill="currentColor" className="w-full h-full">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                      </svg>
+                    </div>
+                  </a>
+                </div>
+              </nav>
+            </div>
+
+            {/* Quick Links */}
+            <nav aria-label="Footer links" className="border-t border-white/20 dark:border-gray-600/50 pt-6">
+              <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-6">
+                <Link to="/privacy" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                  Privacy Policy
+                </Link>
+                <Link to="/terms" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                  Terms of Service
+                </Link>
+                <Link to="/investor" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                  Investor Portal
+                </Link>
+              </div>
+            </nav>
+
+            {/* Legal Disclaimer */}
+            <div className="text-center text-xs md:text-sm text-white/70 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed">
+              <p>
+                © 2024 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
+              </p>
+            </div>
           </div>
         </div>
       </footer>
