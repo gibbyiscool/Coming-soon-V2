@@ -249,7 +249,7 @@ export default function Index() {
               <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
                 Coding nights, game tournaments, and networking meetups.
               </p>
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>
