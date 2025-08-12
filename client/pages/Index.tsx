@@ -183,10 +183,10 @@ export default function Index() {
               <div className="bg-techbrew-orange/20 dark:bg-techbrew-orange/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
                 <Coffee className="w-7 h-7 md:w-8 md:h-8 text-techbrew-orange" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
                 Specialty Coffee & Snacks
               </h3>
-              <p className="text-gray-100 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
                 Fuel your day with craft coffee, protein shakes, and fresh bites.
               </p>
             </div>
