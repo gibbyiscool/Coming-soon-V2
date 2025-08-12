@@ -306,7 +306,7 @@ export default function Index() {
                 <Link to="/terms" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
                   Terms of Service
                 </Link>
-                <Link to="/investor" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
+                <Link to="https://invest.techbrewlab.com" className="text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 font-inter transition-colors text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1">
                   Investor Portal
                 </Link>
               </div>
@@ -315,7 +315,7 @@ export default function Index() {
             {/* Legal Disclaimer */}
             <div className="text-center text-xs md:text-sm text-white/70 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed">
               <p>
-                © 2024 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
+                © 2025 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
               </p>
             </div>
           </div>
