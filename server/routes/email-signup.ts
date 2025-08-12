@@ -39,11 +39,7 @@ export const handleEmailSignup: RequestHandler = async (req, res) => {
       .action("managecontact")
       .request({
         Email: email,
-        Action: "addnoforce", // Don't overwrite existing contacts
-        Properties: {
-          signup_source: "techbrew_website",
-          signup_date: new Date().toISOString(),
-        },
+        Action: "addforce", // Use addforce to handle existing contacts gracefully
       });
 
     console.log("Mailjet response:", result.body);
@@ -66,14 +62,38 @@ export const handleEmailSignup: RequestHandler = async (req, res) => {
     // Handle Mailjet API errors
     if (error && typeof error === "object" && "statusCode" in error) {
       const mailjetError = error as any;
-      
-      // Contact already exists
-      if (mailjetError.statusCode === 400) {
+      const errorMessage = mailjetError.ErrorMessage || mailjetError.originalMessage || "Unknown error";
+
+      console.error("Mailjet API error details:", {
+        statusCode: mailjetError.statusCode,
+        errorMessage,
+        data: mailjetError.response?.data,
+      });
+
+      // Only treat specific duplicate contact errors as success
+      if (mailjetError.statusCode === 400 &&
+          (errorMessage.includes("already exists") ||
+           errorMessage.includes("duplicate") ||
+           errorMessage.includes("Contact already in list"))) {
         return res.json({
           success: true,
           message: "You're already signed up for updates!",
         });
       }
+
+      // For other 400 errors, return more specific error messages
+      if (mailjetError.statusCode === 400) {
+        return res.status(400).json({
+          success: false,
+          error: `Configuration error: ${errorMessage}`,
+        });
+      }
+
+      // For other status codes
+      return res.status(mailjetError.statusCode || 500).json({
+        success: false,
+        error: `Email service error: ${errorMessage}`,
+      });
     }
 
     res.status(500).json({
