@@ -267,7 +267,7 @@ export default function Index() {
                 <img
                   src="https://bsslknboddfiqpqvvktj.supabase.co/storage/v1/object/sign/logo/Logo.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8yZjIwODY3NC01ODY2LTQ4ZWMtYjYwZi00ZjM4MDgzZGQyOWYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL0xvZ28ud2VicCIsImlhdCI6MTc1NTAzOTc0OSwiZXhwIjoxNzg2NTc1NzQ5fQ.Qi_JM9MyfdkMaZ2ejFbR7KudqKOkibiiTh65Cbl5Bag"
                   alt="TechBrew logo"
-                  className="h-14 w-auto"
+                  className="h-20 w-auto"
                 />
               </div>
             </div>
