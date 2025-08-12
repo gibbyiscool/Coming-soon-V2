@@ -53,12 +53,20 @@ export default function Index() {
     <div className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-gray-100 dark:from-gray-900 dark:via-gray-800/90 dark:to-gray-800 transition-colors duration-300 relative overflow-hidden">
       {/* Global Animated particles background */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <div className="absolute w-96 h-96 bg-techbrew-purple/15 dark:bg-techbrew-purple/20 rounded-full blur-3xl animate-pulse -top-48 -left-48"></div>
-        <div className="absolute w-64 h-64 bg-techbrew-teal/15 dark:bg-techbrew-teal/20 rounded-full blur-2xl animate-pulse delay-1000 top-1/3 right-0"></div>
-        <div className="absolute w-80 h-80 bg-techbrew-orange/15 dark:bg-techbrew-orange/20 rounded-full blur-3xl animate-pulse delay-500 bottom-0 left-1/3"></div>
-        <div className="absolute w-72 h-72 bg-techbrew-purple/10 dark:bg-techbrew-purple/15 rounded-full blur-2xl animate-pulse delay-2000 top-2/3 left-0"></div>
-        <div className="absolute w-60 h-60 bg-techbrew-teal/10 dark:bg-techbrew-teal/15 rounded-full blur-3xl animate-pulse delay-3000 bottom-1/4 right-1/4"></div>
-        <div className="absolute w-88 h-88 bg-techbrew-orange/10 dark:bg-techbrew-orange/15 rounded-full blur-3xl animate-pulse delay-1500 top-3/4 right-0"></div>
+        <div className="absolute w-96 h-96 bg-techbrew-purple/25 dark:bg-techbrew-purple/20 rounded-full blur-3xl animate-pulse -top-48 -left-48"></div>
+        <div className="absolute w-64 h-64 bg-techbrew-teal/25 dark:bg-techbrew-teal/20 rounded-full blur-2xl animate-pulse delay-1000 top-1/3 right-0"></div>
+        <div className="absolute w-80 h-80 bg-techbrew-orange/25 dark:bg-techbrew-orange/20 rounded-full blur-3xl animate-pulse delay-500 bottom-0 left-1/3"></div>
+        <div className="absolute w-72 h-72 bg-techbrew-purple/20 dark:bg-techbrew-purple/15 rounded-full blur-2xl animate-pulse delay-2000 top-2/3 left-0"></div>
+        <div className="absolute w-60 h-60 bg-techbrew-teal/20 dark:bg-techbrew-teal/15 rounded-full blur-3xl animate-pulse delay-3000 bottom-1/4 right-1/4"></div>
+        <div className="absolute w-88 h-88 bg-techbrew-orange/20 dark:bg-techbrew-orange/15 rounded-full blur-3xl animate-pulse delay-1500 top-3/4 right-0"></div>
+
+        {/* Additional particles for more color */}
+        <div className="absolute w-52 h-52 bg-techbrew-teal/15 dark:bg-techbrew-teal/10 rounded-full blur-2xl animate-pulse delay-4000 top-1/2 left-1/4"></div>
+        <div className="absolute w-44 h-44 bg-techbrew-purple/15 dark:bg-techbrew-purple/10 rounded-full blur-xl animate-pulse delay-3500 bottom-1/3 right-1/3"></div>
+        <div className="absolute w-68 h-68 bg-techbrew-orange/12 dark:bg-techbrew-orange/8 rounded-full blur-2xl animate-pulse delay-2500 top-1/4 right-1/2"></div>
+        <div className="absolute w-36 h-36 bg-techbrew-teal/18 dark:bg-techbrew-teal/12 rounded-full blur-xl animate-pulse delay-5000 bottom-2/3 left-1/2"></div>
+        <div className="absolute w-56 h-56 bg-techbrew-purple/12 dark:bg-techbrew-purple/8 rounded-full blur-2xl animate-pulse delay-4500 top-3/5 right-1/5"></div>
+        <div className="absolute w-48 h-48 bg-techbrew-orange/15 dark:bg-techbrew-orange/10 rounded-full blur-xl animate-pulse delay-6000 bottom-1/5 left-3/4"></div>
       </div>
 
       {/* Theme Toggle */}
