@@ -50,13 +50,23 @@ export default function Index() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
+    <div className="min-h-screen bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300 relative overflow-hidden">
+      {/* Global Animated particles background */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div className="absolute w-96 h-96 bg-white/5 dark:bg-techbrew-purple/20 rounded-full blur-3xl animate-pulse -top-48 -left-48"></div>
+        <div className="absolute w-64 h-64 bg-white/5 dark:bg-techbrew-teal/20 rounded-full blur-2xl animate-pulse delay-1000 top-1/3 right-0"></div>
+        <div className="absolute w-80 h-80 bg-white/5 dark:bg-techbrew-orange/20 rounded-full blur-3xl animate-pulse delay-500 bottom-0 left-1/3"></div>
+        <div className="absolute w-72 h-72 bg-white/5 dark:bg-techbrew-purple/15 rounded-full blur-2xl animate-pulse delay-2000 top-2/3 left-0"></div>
+        <div className="absolute w-60 h-60 bg-white/5 dark:bg-techbrew-teal/15 rounded-full blur-3xl animate-pulse delay-3000 bottom-1/4 right-1/4"></div>
+        <div className="absolute w-88 h-88 bg-white/5 dark:bg-techbrew-orange/15 rounded-full blur-3xl animate-pulse delay-1500 top-3/4 right-0"></div>
+      </div>
+
       {/* Theme Toggle */}
       <ThemeToggle />
-      
+
       {/* Skip to main content link for accessibility */}
-      <a 
-        href="#main-content" 
+      <a
+        href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-white text-black px-4 py-2 rounded-md z-50 focus:outline-none focus:ring-2 focus:ring-techbrew-teal"
       >
         Skip to main content
@@ -64,12 +74,6 @@ export default function Index() {
 
       {/* Hero Section with Logo */}
       <section className="relative pt-28 md:pt-36 pb-14 md:pb-20 px-4" aria-label="Hero section">
-        {/* Animated particles background */}
-        <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-          <div className="absolute w-96 h-96 bg-white/5 dark:bg-techbrew-purple/20 rounded-full blur-3xl animate-pulse -top-48 -left-48"></div>
-          <div className="absolute w-64 h-64 bg-white/5 dark:bg-techbrew-teal/20 rounded-full blur-2xl animate-pulse delay-1000 top-1/3 right-0"></div>
-          <div className="absolute w-80 h-80 bg-white/5 dark:bg-techbrew-orange/20 rounded-full blur-3xl animate-pulse delay-500 bottom-0 left-1/3"></div>
-        </div>
         
         <div className="relative z-10 max-w-6xl mx-auto" id="main-content">
           {/* Logo */}
@@ -164,7 +168,7 @@ export default function Index() {
       </section>
 
       {/* What We're Brewing Section - More Compact */}
-      <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Our services">
+      <section className="relative py-12 md:py-16 px-4 bg-black/10 dark:bg-black/20 backdrop-blur-sm" aria-label="Our services">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center">
             What We're Brewing
@@ -224,7 +228,7 @@ export default function Index() {
 
 
       {/* Investor Section - Near Footer */}
-      <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Investor information">
+      <section className="relative py-12 md:py-16 px-4 bg-black/10 dark:bg-black/20 backdrop-blur-sm" aria-label="Investor information">
         <div className="max-w-4xl mx-auto">
           <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
             <div className="text-center mb-8">
@@ -258,7 +262,7 @@ export default function Index() {
       </section>
 
       {/* Footer - More Compact */}
-      <footer className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" role="contentinfo">
+      <footer className="relative py-12 md:py-16 px-4 bg-black/10 dark:bg-black/20 backdrop-blur-sm" role="contentinfo">
         <div className="max-w-6xl mx-auto">
           <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
             {/* Logo */}
