@@ -199,10 +199,10 @@ export default function Index() {
               <div className="bg-techbrew-teal/20 dark:bg-techbrew-teal/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
                 <Code className="w-7 h-7 md:w-8 md:h-8 text-techbrew-teal" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
                 Collaborative Tech Workspace
               </h3>
-              <p className="text-gray-100 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
                 From gaming rigs to solder stations, we've got your creative workflow covered.
               </p>
             </div>
