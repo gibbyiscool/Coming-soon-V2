@@ -288,40 +288,40 @@ export default function Index() {
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-gray-700/40 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-600/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/60 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-300/50 dark:border-gray-600/50 hover:bg-white/80 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on LinkedIn"
                   >
-                    <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                    <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
                     href="https://youtube.com/@techbrew"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-gray-700/40 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-600/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/60 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-300/50 dark:border-gray-600/50 hover:bg-white/80 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on YouTube"
                   >
-                    <Youtube className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                    <Youtube className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
                     href="https://instagram.com/techbrew"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-gray-700/40 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-600/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/60 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-300/50 dark:border-gray-600/50 hover:bg-white/80 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on Instagram"
                   >
-                    <Instagram className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200" />
+                    <Instagram className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
                     href="https://tiktok.com/@techbrew"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-gray-700/40 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-600/30 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                    className="bg-white/60 dark:bg-gray-800/40 backdrop-blur-md w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center border border-gray-300/50 dark:border-gray-600/50 hover:bg-white/80 dark:hover:bg-gray-700/50 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                     aria-label="Follow us on TikTok"
                   >
-                    <div className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-gray-200 flex items-center justify-center">
+                    <div className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200 flex items-center justify-center">
                       <svg viewBox="0 0 24 24" fill="currentColor" className="w-full h-full">
                         <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
                       </svg>
