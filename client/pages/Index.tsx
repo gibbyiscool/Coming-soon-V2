@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 import { Mail, Code, Coffee, Users, Linkedin, Instagram, Twitter, ArrowRight } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
