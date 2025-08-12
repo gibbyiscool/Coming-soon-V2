@@ -170,7 +170,7 @@ export default function Index() {
       {/* What We're Brewing Section - More Compact */}
       <section className="relative py-12 md:py-16 px-4" aria-label="Our services">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center drop-shadow-lg">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-12 text-center drop-shadow-lg">
             What We're Brewing
           </h2>
           
