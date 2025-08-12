@@ -109,7 +109,7 @@ export default function Index() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="Enter your email for updates"
-                        className="w-full rounded-xl bg-gray-800/50 dark:bg-gray-800/50 px-4 py-3 outline-none text-white dark:text-gray-100 placeholder-gray-300 dark:placeholder-gray-400 border border-gray-600/30 dark:border-gray-600/30 focus:border-techbrew-teal/50 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
+                        className="w-full rounded-xl bg-white/90 dark:bg-gray-800/50 px-4 py-3 outline-none text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 border border-gray-300/50 dark:border-gray-600/30 focus:border-techbrew-teal/70 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
                         aria-label="Email address"
                         aria-describedby="email-disclaimer"
                       />
