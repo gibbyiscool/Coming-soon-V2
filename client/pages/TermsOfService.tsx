@@ -141,6 +141,11 @@ export default function TermsOfService() {
                   <strong>Translation:</strong> You're agreeing to play nice while we build our sandbox. We're not open yet, but when we are, we'll provide coffee and workspace, you provide money and hopefully good vibes.
                 </p>
               </div>
+              <div className="bg-gray-50/50 dark:bg-gray-700/30 p-4 rounded-xl">
+                <p className="text-sm text-gray-600 dark:text-gray-400">
+                  <strong>Disclaimer:</strong> Starbucks is a registered trademark of Starbucks Corporation. We are not affiliated with them — they just happen to be everywhere.
+                </p>
+              </div>
             </div>
           </div>
 
