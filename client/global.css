@@ -94,3 +94,80 @@
     @apply bg-background text-foreground font-inter;
   }
 }
+
+/* Custom particle animations */
+@keyframes slow-pulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes float-horizontal {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(30px);
+  }
+}
+
+@keyframes float-vertical {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes float-diagonal {
+  0%, 100% {
+    transform: translate(0px, 0px);
+  }
+  50% {
+    transform: translate(20px, -15px);
+  }
+}
+
+@keyframes float-circular {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(15px, -10px);
+  }
+  50% {
+    transform: translate(0px, -20px);
+  }
+  75% {
+    transform: translate(-15px, -10px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+
+.particle-slow-pulse {
+  animation: slow-pulse 4s ease-in-out infinite;
+}
+
+.particle-float-h {
+  animation: float-horizontal 8s ease-in-out infinite;
+}
+
+.particle-float-v {
+  animation: float-vertical 10s ease-in-out infinite;
+}
+
+.particle-float-d {
+  animation: float-diagonal 12s ease-in-out infinite;
+}
+
+.particle-float-c {
+  animation: float-circular 15s ease-in-out infinite;
+}
