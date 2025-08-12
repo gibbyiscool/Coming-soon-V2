@@ -213,7 +213,7 @@ export default function Index() {
 
             <div className="text-center mb-6">
               <Link
-                to="https:\\invest.techbrewlab.com"
+                to="https:\\invest.techbrewlab.com "
                 className="inline-flex items-center gap-2 px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
                 aria-label="Request access to investor portal"
               >
