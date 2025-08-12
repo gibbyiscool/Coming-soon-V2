@@ -7,16 +7,19 @@ import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
 export default function Index() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [message, setMessage] = useState("");
 
   const handleEmailSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
       setStatus("error");
+      setMessage("Please enter a valid email address.");
       return;
     }
 
     setStatus("sending");
+    setMessage("");
 
     try {
       const requestBody: EmailSignupRequest = { email };
@@ -32,13 +35,16 @@ export default function Index() {
 
       if (data.success) {
         setStatus("success");
+        setMessage(data.message);
         setEmail(""); // Clear the form on success
       } else {
         setStatus("error");
+        setMessage(data.error || "Failed to sign up. Please try again.");
         console.error("Email signup failed:", data.error);
       }
     } catch (error) {
       setStatus("error");
+      setMessage("Network error. Please check your connection and try again.");
       console.error("Email signup error:", error);
     }
   };
@@ -130,9 +136,13 @@ export default function Index() {
                 </div>
 
 
-                {status === "error" && (
-                  <p className="mt-3 text-sm text-red-300 dark:text-red-400">
-                    Please enter a valid email address.
+                {(status === "error" || status === "success") && message && (
+                  <p className={`mt-3 text-sm ${
+                    status === "error"
+                      ? "text-red-300 dark:text-red-400"
+                      : "text-green-300 dark:text-green-400"
+                  }`}>
+                    {message}
                   </p>
                 )}
               </div>
