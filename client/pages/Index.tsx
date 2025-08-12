@@ -215,10 +215,10 @@ export default function Index() {
               <div className="bg-techbrew-purple/20 dark:bg-techbrew-purple/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
                 <Users className="w-7 h-7 md:w-8 md:h-8 text-techbrew-purple" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-white dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
                 Events & Community
               </h3>
-              <p className="text-gray-100 dark:text-gray-300 font-inter text-sm md:text-base">
+              <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
                 Coding nights, game tournaments, and networking meetups.
               </p>
             </div>
