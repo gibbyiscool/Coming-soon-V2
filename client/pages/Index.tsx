@@ -47,12 +47,7 @@ export default function Index() {
         
         <div className="relative z-10 max-w-6xl mx-auto" id="main-content">
           {/* Logo */}
-          <motion.div 
-            initial={{ opacity: 0, y: -8 }} 
-            animate={{ opacity: 1, y: 0 }} 
-            transition={{ duration: 0.5 }} 
-            className="mb-8 flex items-center gap-3"
-          >
+          <div className="mb-8 flex items-center gap-3 animate-in fade-in slide-in-from-top-2 duration-500">
             <div 
               className="h-10 w-10 rounded-xl bg-white/90 dark:bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20"
               role="img"
@@ -63,35 +58,20 @@ export default function Index() {
             <span className="text-xl md:text-2xl font-poppins font-semibold tracking-wide text-white dark:text-gray-100">
               TechBrew
             </span>
-          </motion.div>
+          </div>
 
           <div className="grid gap-8 md:grid-cols-12 md:gap-10 items-center">
             {/* Left Side - Main Content */}
             <div className="md:col-span-7">
-              <motion.h1 
-                initial={{ opacity: 0, y: 8 }} 
-                animate={{ opacity: 1, y: 0 }} 
-                transition={{ duration: 0.6, delay: 0.05 }} 
-                className="text-4xl md:text-6xl font-extrabold leading-tight text-white dark:text-gray-100 font-poppins"
-              >
+              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-white dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75">
                 Innovation Starts with a Sip
-              </motion.h1>
+              </h1>
               
-              <motion.p 
-                initial={{ opacity: 0, y: 8 }} 
-                animate={{ opacity: 1, y: 0 }} 
-                transition={{ duration: 0.6, delay: 0.12 }} 
-                className="mt-4 md:mt-6 text-white/90 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter"
-              >
+              <p className="mt-4 md:mt-6 text-white/90 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150">
                 A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
-              </motion.p>
+              </p>
 
-              <motion.div 
-                initial={{ opacity: 0, y: 8 }} 
-                animate={{ opacity: 1, y: 0 }} 
-                transition={{ duration: 0.6, delay: 0.18 }} 
-                className="mt-8"
-              >
+              <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
                 {/* Email Signup Form with Glass Panel */}
                 <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-white/20 dark:border-gray-600/50">
                   <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-3" role="form" aria-label="Email newsletter signup">
@@ -149,16 +129,12 @@ export default function Index() {
                     Please enter a valid email address.
                   </p>
                 )}
-              </motion.div>
+              </div>
             </div>
 
             {/* Right Side - Now Brewing Soon Card */}
             <div className="md:col-span-5">
-              <motion.div 
-                initial={{ opacity: 0, y: 12 }} 
-                animate={{ opacity: 1, y: 0 }} 
-                transition={{ duration: 0.7, delay: 0.1 }}
-              >
+              <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-150">
                 <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300">
                   <div className="flex items-center gap-3 text-white/90 dark:text-gray-200">
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
@@ -170,7 +146,7 @@ export default function Index() {
                     Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
                   </p>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </div>
         </div>
@@ -179,23 +155,13 @@ export default function Index() {
       {/* What We're Brewing Section - More Compact */}
       <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Our services">
         <div className="max-w-6xl mx-auto">
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center"
-          >
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center">
             What We're Brewing
-          </motion.h2>
+          </h2>
           
           <div className="grid md:grid-cols-3 gap-6 md:gap-8" role="list">
             {/* Card 1 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              viewport={{ once: true }}
+            <div 
               className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
@@ -208,14 +174,10 @@ export default function Index() {
               <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
                 Fuel your day with craft coffee, protein shakes, and fresh bites.
               </p>
-            </motion.div>
+            </div>
             
             {/* Card 2 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
+            <div 
               className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
@@ -228,14 +190,10 @@ export default function Index() {
               <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
                 From gaming rigs to solder stations, we've got your creative workflow covered.
               </p>
-            </motion.div>
+            </div>
             
             {/* Card 3 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
+            <div 
               className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-600/50 hover:bg-white/15 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
               role="listitem"
             >
@@ -248,7 +206,7 @@ export default function Index() {
               <p className="text-white/80 dark:text-gray-300 font-inter text-sm md:text-base">
                 Coding nights, game tournaments, and networking meetups.
               </p>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -256,34 +214,16 @@ export default function Index() {
       {/* Join the Community Section - More Compact */}
       <section className="py-12 md:py-16 px-4" aria-label="Social media and community">
         <div className="max-w-4xl mx-auto text-center">
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-6 md:mb-8"
-          >
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-6 md:mb-8">
             Join the Community
-          </motion.h2>
+          </h2>
           
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            viewport={{ once: true }}
-            className="text-lg md:text-xl text-white/90 dark:text-gray-200 font-inter mb-8 md:mb-12 max-w-2xl mx-auto"
-          >
+          <p className="text-lg md:text-xl text-white/90 dark:text-gray-200 font-inter mb-8 md:mb-12 max-w-2xl mx-auto">
             Follow us for sneak peeks and behind-the-scenes updates as we build Nashville's tech café.
-          </motion.p>
+          </p>
           
           {/* Social Media Icons */}
-          <motion.nav 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            viewport={{ once: true }}
-            aria-label="Social media links"
-          >
+          <nav aria-label="Social media links">
             <div className="flex justify-center gap-6 md:gap-8" role="list">
               <a 
                 href="#"
@@ -310,7 +250,7 @@ export default function Index() {
                 <Twitter className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
               </a>
             </div>
-          </motion.nav>
+          </nav>
         </div>
       </section>
 
