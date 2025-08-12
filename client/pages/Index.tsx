@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Mail, Code, Coffee, Users, Linkedin, Instagram, Twitter } from "lucide-react";
+import { Mail, Code, Coffee, Users, Linkedin, Instagram, Twitter, ArrowRight } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export default function Index() {
@@ -21,15 +21,34 @@ export default function Index() {
       <ThemeToggle />
       
       {/* Skip to main content link for accessibility */}
-      <a
-        href="#main-content"
+      <a 
+        href="#main-content" 
         className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-white text-black px-4 py-2 rounded-md z-50 focus:outline-none focus:ring-2 focus:ring-techbrew-teal"
       >
         Skip to main content
       </a>
+      
+      {/* Header Section */}
+      <header className="relative px-4 py-6">
+        <div className="max-w-6xl mx-auto flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center gap-3">
+            <div 
+              className="w-12 h-12 bg-white/10 dark:bg-white/10 backdrop-blur-md rounded-lg border border-white/20 dark:border-white/30 flex items-center justify-center"
+              role="img"
+              aria-label="TechBrew logo"
+            >
+              <span className="text-lg font-poppins font-bold text-white" aria-hidden="true">TB</span>
+            </div>
+            <h1 className="text-2xl md:text-3xl font-poppins font-bold text-white dark:text-gray-100">
+              TechBrew
+            </h1>
+          </div>
+        </div>
+      </header>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center px-4 py-20" aria-label="Hero section">
+      <section className="relative flex items-center justify-center px-4 py-20 min-h-[80vh]" aria-label="Hero section">
         {/* Animated particles background */}
         <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
           <div className="absolute w-96 h-96 bg-white/5 dark:bg-techbrew-purple/20 rounded-full blur-3xl animate-pulse -top-48 -left-48"></div>
@@ -37,76 +56,73 @@ export default function Index() {
           <div className="absolute w-80 h-80 bg-white/5 dark:bg-techbrew-orange/20 rounded-full blur-3xl animate-pulse delay-500 bottom-0 left-1/3"></div>
         </div>
         
-        <div className="relative z-10 text-center max-w-4xl mx-auto" id="main-content">
-          {/* Logo Area - More prominent */}
-          <div className="mb-16">
-            <div
-              className="w-20 h-20 mx-auto mb-6 bg-white/10 dark:bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 dark:border-white/30 flex items-center justify-center"
-              role="img"
-              aria-label="TechBrew logo"
-            >
-              <span className="text-2xl font-poppins font-bold text-white" aria-hidden="true">TB</span>
-            </div>
-            <h1 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100">
-              TechBrew
-            </h1>
-          </div>
-          
-          {/* Main Headline */}
-          <h2 className="text-4xl md:text-6xl lg:text-7xl font-poppins font-bold text-white dark:text-gray-100 mb-6 leading-tight">
-            Innovation Starts with a Sip
-          </h2>
-          
-          {/* Subheadline */}
-          <p className="text-lg md:text-xl lg:text-2xl font-inter text-white/90 dark:text-gray-200 mb-12 max-w-3xl mx-auto leading-relaxed">
-            A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
-          </p>
-          
-          {/* Email Signup Form */}
-          <div className="mb-8">
-            <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto" role="form" aria-label="Email newsletter signup">
-              <div className="flex-1">
-                <label htmlFor="email-input" className="sr-only">Email address for updates</label>
-                <input
-                  id="email-input"
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Enter your email for updates"
-                  className="w-full px-6 py-4 rounded-xl bg-white/10 dark:bg-gray-800/80 backdrop-blur-md border border-white/20 dark:border-gray-600 text-white dark:text-gray-100 placeholder-white/70 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:border-transparent transition-all duration-200"
-                  required
-                  aria-required="true"
-                  aria-describedby="email-disclaimer"
-                />
-              </div>
-              <button
-                type="submit"
-                className="px-8 py-4 bg-techbrew-purple dark:bg-techbrew-purple text-white font-inter font-semibold rounded-xl hover:bg-techbrew-purple/80 dark:hover:bg-techbrew-purple/90 transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
-                aria-describedby="email-disclaimer"
-              >
-                {isSubmitted ? "Thanks!" : "Keep Me Posted"}
-              </button>
-            </form>
-            <p id="email-disclaimer" className="text-sm text-white/70 dark:text-gray-400 mt-4 max-w-md mx-auto">
-              By signing up, you agree to receive updates from TechBrew. We respect your privacy.
+        <div className="relative z-10 max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center" id="main-content">
+          {/* Left Side - Main Content */}
+          <div className="text-center lg:text-left">
+            {/* Main Headline */}
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-poppins font-bold text-white dark:text-gray-100 mb-6 leading-tight">
+              Innovation Starts with a Sip
+            </h2>
+            
+            {/* Subheadline */}
+            <p className="text-lg md:text-xl text-white/90 dark:text-gray-200 mb-12 leading-relaxed">
+              A collaborative space for IT pros, gamers, and digital creators to connect, code, and caffeinate.
             </p>
+            
+            {/* Email Signup Form */}
+            <div className="mb-8">
+              <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto lg:mx-0" role="form" aria-label="Email newsletter signup">
+                <div className="flex-1">
+                  <label htmlFor="email-input" className="sr-only">Email address for updates</label>
+                  <input
+                    id="email-input"
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="Enter your email for updates"
+                    className="w-full px-6 py-4 rounded-xl bg-white/10 dark:bg-gray-800/80 backdrop-blur-md border border-white/20 dark:border-gray-600 text-white dark:text-gray-100 placeholder-white/70 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:border-transparent transition-all duration-200"
+                    required
+                    aria-required="true"
+                    aria-describedby="email-disclaimer"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="px-8 py-4 bg-techbrew-purple dark:bg-techbrew-purple text-white font-inter font-semibold rounded-xl hover:bg-techbrew-purple/80 dark:hover:bg-techbrew-purple/90 transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
+                  aria-describedby="email-disclaimer"
+                >
+                  {isSubmitted ? "Thanks!" : "Keep Me Posted"}
+                </button>
+              </form>
+              <p id="email-disclaimer" className="text-sm text-white/70 dark:text-gray-400 mt-4 max-w-md mx-auto lg:mx-0">
+                By signing up, you agree to receive updates from TechBrew. We respect your privacy.
+              </p>
+            </div>
           </div>
-          
-          {/* Investor Button */}
-          <Link
-            to="/investor"
-            className="inline-block px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
-            aria-label="Request access to investor portal"
-          >
-            Request Investor Access
-          </Link>
+
+          {/* Right Side - Now Brewing Soon Card */}
+          <div className="flex justify-center lg:justify-end">
+            <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 border border-white/20 dark:border-gray-600/50 max-w-sm w-full">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
+                  <Coffee className="w-5 h-5 text-techbrew-teal" />
+                </div>
+                <h3 className="text-lg font-poppins font-bold text-white dark:text-gray-100">
+                  Now Brewing Soon
+                </h3>
+              </div>
+              <p className="text-white/80 dark:text-gray-300 font-inter leading-relaxed">
+                Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* What We're Brewing Section - More Compact */}
       <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Our services">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-white dark:text-gray-100 mb-12 text-center">
             What We're Brewing
           </h2>
           
@@ -167,7 +183,7 @@ export default function Index() {
           {/* Social Media Icons */}
           <nav aria-label="Social media links">
             <div className="flex justify-center gap-6 md:gap-8" role="list">
-              <a
+              <a 
                 href="#"
                 role="listitem"
                 className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
@@ -175,15 +191,15 @@ export default function Index() {
               >
                 <Linkedin className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
               </a>
-              <a
+              <a 
                 href="#"
-                role="listitem"
+                role="listitem" 
                 className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
                 aria-label="Follow us on Instagram"
               >
                 <Instagram className="w-6 h-6 md:w-8 md:h-8 text-white dark:text-gray-200" />
               </a>
-              <a
+              <a 
                 href="#"
                 role="listitem"
                 className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center border border-white/20 dark:border-gray-600/50 hover:bg-white/20 dark:hover:bg-gray-700/40 transition-all duration-200 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent"
@@ -193,6 +209,35 @@ export default function Index() {
               </a>
             </div>
           </nav>
+        </div>
+      </section>
+
+      {/* Investor Section - New section near footer */}
+      <section className="py-12 md:py-16 px-4 bg-white/5 dark:bg-gray-900/50 backdrop-blur-sm" aria-label="Investor information">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-8">
+            Investment Opportunities
+          </h2>
+          
+          <p className="text-lg text-white/90 dark:text-gray-200 font-inter mb-8 max-w-2xl mx-auto">
+            Interested in being part of Nashville's next great tech space? We're exploring investment opportunities with qualified partners.
+          </p>
+          
+          <Link 
+            to="/investor"
+            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent mb-6"
+            aria-label="Request access to investor portal"
+          >
+            Request Investor Access
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+
+          {/* Investment Disclaimer */}
+          <div className="bg-techbrew-orange/10 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/30 dark:border-techbrew-orange/40">
+            <p className="text-sm text-white/80 dark:text-gray-300 font-inter leading-relaxed">
+              <strong className="text-white dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -222,7 +267,7 @@ export default function Index() {
           {/* Legal Disclaimer */}
           <div className="text-center text-xs md:text-sm text-white/70 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed">
             <p>
-              TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal.
+              © 2024 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
             </p>
           </div>
         </div>
