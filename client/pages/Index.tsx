@@ -74,16 +74,11 @@ export default function Index() {
         <div className="relative z-10 max-w-6xl mx-auto" id="main-content">
           {/* Logo */}
           <div className="mb-8 flex items-center gap-3 animate-in fade-in slide-in-from-top-2 duration-500">
-            <div 
-              className="h-10 w-10 rounded-xl bg-white/90 dark:bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20"
-              role="img"
-              aria-label="TechBrew logo"
-            >
-              <span className="text-lg font-poppins font-bold text-gray-800 dark:text-white" aria-hidden="true">TB</span>
-            </div>
-            <span className="text-xl md:text-2xl font-poppins font-semibold tracking-wide text-white dark:text-gray-100">
-              TechBrew
-            </span>
+            <img
+              src="https://bsslknboddfiqpqvvktj.supabase.co/storage/v1/object/sign/logo/Logo.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8yZjIwODY3NC01ODY2LTQ4ZWMtYjYwZi00ZjM4MDgzZGQyOWYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL0xvZ28ud2VicCIsImlhdCI6MTc1NTA0OTU4OCwiZXhwIjoxNzg2NTc1NTg4fQ.0uscBrptNqpAgsRQaHP0e_ISvgCN6Yo1f-9IR8VR_U4"
+              alt="TechBrew logo"
+              className="h-12 w-auto"
+            />
           </div>
 
           <div className="grid gap-8 md:grid-cols-12 md:gap-10 items-center">
@@ -268,15 +263,12 @@ export default function Index() {
           <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20 dark:border-gray-600/50">
             {/* Logo */}
             <div className="text-center mb-8">
-              <div className="flex items-center justify-center gap-3 mb-4">
-                <div
-                  className="h-10 w-10 rounded-xl bg-white/90 dark:bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20"
-                  role="img"
-                  aria-label="TechBrew logo"
-                >
-                  <span className="text-lg font-poppins font-bold text-gray-800 dark:text-white" aria-hidden="true">TB</span>
-                </div>
-                <span className="text-xl md:text-2xl font-poppins font-bold text-white dark:text-gray-100">TechBrew</span>
+              <div className="flex items-center justify-center mb-4">
+                <img
+                  src="https://bsslknboddfiqpqvvktj.supabase.co/storage/v1/object/sign/logo/Logo.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8yZjIwODY3NC01ODY2LTQ4ZWMtYjYwZi00ZjM4MDgzZGQyOWYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL0xvZ28ud2VicCIsImlhdCI6MTc1NTA0OTU4OCwiZXhwIjoxNzg2NTc1NTg4fQ.0uscBrptNqpAgsRQaHP0e_ISvgCN6Yo1f-9IR8VR_U4"
+                  alt="TechBrew logo"
+                  className="h-10 w-auto"
+                />
               </div>
             </div>
 
