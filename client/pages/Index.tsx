@@ -252,9 +252,9 @@ export default function Index() {
             </div>
 
             {/* Investment Disclaimer */}
-            <div className="bg-techbrew-orange/10 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/30 dark:border-techbrew-orange/40">
-              <p className="text-sm text-gray-100 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
-                <strong className="text-white dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
+            <div className="bg-techbrew-orange/5 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/20 dark:border-techbrew-orange/40">
+              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
+                <strong className="text-gray-900 dark:text-gray-100">Investment Disclaimer:</strong> TechBrew is a privately held startup. The information provided on this site is for general informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Investment opportunities are available only to qualified investors through our secure investor portal. All investments involve risk, including potential loss of principal.
               </p>
             </div>
           </div>
