@@ -150,7 +150,7 @@ export default function Index() {
             {/* Right Side - Now Brewing Soon Card */}
             <div className="md:col-span-5">
               <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-150">
-                <div className="bg-gray-800/40 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-600/30 dark:border-gray-600/50 hover:bg-gray-700/50 dark:hover:bg-gray-700/40 transition-all duration-300 shadow-lg">
+                <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 shadow-lg">
                   <div className="flex items-center gap-3 text-white dark:text-gray-200">
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
                       <Coffee className="h-6 w-6 text-techbrew-teal" />
