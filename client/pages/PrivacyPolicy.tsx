@@ -346,7 +346,7 @@ export default function PrivacyPolicy() {
                   📧 Email Us
                 </h4>
                 <p className="text-techbrew-teal font-semibold">
-                  privacy@techbrew.cafe
+                  privacy@techbrewlab.com
                 </p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">
                   Response: 24-48 hours
