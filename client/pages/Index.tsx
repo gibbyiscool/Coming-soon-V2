@@ -232,10 +232,10 @@ export default function Index() {
         <div className="max-w-4xl mx-auto">
           <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-gray-200/60 dark:border-gray-600/50">
             <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white dark:text-gray-100 mb-4 drop-shadow-lg">
+              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4 drop-shadow-lg">
                 Investment Opportunities
               </h2>
-              <p className="text-lg text-gray-100 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
+              <p className="text-lg text-gray-700 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
                 Interested in being part of Nashville's next great tech space? We're exploring investment opportunities with qualified partners.
               </p>
             </div>
