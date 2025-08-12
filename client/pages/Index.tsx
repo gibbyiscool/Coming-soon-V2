@@ -98,7 +98,7 @@ export default function Index() {
 
               <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
                 {/* Email Signup Form with Glass Panel */}
-                <div className="bg-gray-800/40 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-gray-600/30 dark:border-gray-600/50 shadow-lg">
+                <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-gray-200/60 dark:border-gray-600/50 shadow-lg">
                   <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row gap-3" role="form" aria-label="Email newsletter signup">
                     <div className="flex-1">
                       <label htmlFor="email-input" className="sr-only">Email address for updates</label>
