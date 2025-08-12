@@ -157,7 +157,7 @@ export default function Index() {
                     </div>
                     <h3 className="text-lg font-semibold font-poppins">Brewing Soon</h3>
                   </div>
-                  <p className="mt-3 text-gray-100 dark:text-gray-300 font-inter drop-shadow-sm">
+                  <p className="mt-3 text-gray-700 dark:text-gray-300 font-inter drop-shadow-sm">
                     Minimal fluff. Maximum signal. Clean design, powerful workstations, and events worth showing up for.
                   </p>
                 </div>
