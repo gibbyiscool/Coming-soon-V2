@@ -347,7 +347,7 @@ export default function Index() {
             </nav>
 
             {/* Legal Disclaimer */}
-            <div className="text-center text-xs md:text-sm text-gray-200 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
+            <div className="text-center text-xs md:text-sm text-gray-600 dark:text-gray-400 font-inter max-w-4xl mx-auto leading-relaxed drop-shadow-sm">
               <p>
                 © 2025 TechBrew. All rights reserved. TechBrew is a privately held startup based in Nashville, Tennessee.
               </p>
