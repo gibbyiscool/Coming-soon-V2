@@ -176,8 +176,8 @@ export default function Index() {
           
           <div className="grid md:grid-cols-3 gap-6 md:gap-8" role="list">
             {/* Card 1 */}
-            <div 
-              className="bg-gray-800/40 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-600/30 dark:border-gray-600/50 hover:bg-gray-700/50 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal" 
+            <div
+              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
               <div className="bg-techbrew-orange/20 dark:bg-techbrew-orange/40 w-14 h-14 md:w-16 md:h-16 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
