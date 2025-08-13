@@ -393,7 +393,7 @@ export default function Index() {
               <nav aria-label="Social media links">
                 <div className="flex justify-center gap-4 md:gap-6" role="list">
                   <a
-                    href="www.linkedin.com/company/techbrewcafe"
+                    href="https://www.linkedin.com/company/techbrewcafe"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
