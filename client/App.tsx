@@ -38,9 +38,15 @@ const App = () => (
   </QueryClientProvider>
 );
 
-// Ensure root is only created once
+// Create root only once
 const container = document.getElementById("root")!;
-if (!container._reactRootContainer) {
-  const root = createRoot(container);
-  root.render(<App />);
+let root: ReturnType<typeof createRoot>;
+
+if (!(container as any)._reactRoot) {
+  root = createRoot(container);
+  (container as any)._reactRoot = root;
+} else {
+  root = (container as any)._reactRoot;
 }
+
+root.render(<App />);
