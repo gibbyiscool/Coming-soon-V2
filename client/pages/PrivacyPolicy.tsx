@@ -8,6 +8,7 @@ import {
   Lock,
   UserX,
   AlertCircle,
+  Cookie,
 } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
@@ -257,6 +258,118 @@ export default function PrivacyPolicy() {
                       after 30 days)
                     </li>
                   </ul>
+                </div>
+
+                <div className="bg-blue-50/50 dark:bg-blue-900/20 p-4 rounded-xl border border-blue-200/50 dark:border-blue-800/50">
+                  <h4 className="font-medium text-gray-900 dark:text-gray-100 mb-2">
+                    📊 Google Analytics (With Your Consent):
+                  </h4>
+                  <ul className="space-y-1 text-sm">
+                    <li>
+                      • <strong>Page Views & Bounce Rate:</strong> How people
+                      use our site
+                    </li>
+                    <li>
+                      • <strong>General Location:</strong> City/region level
+                      only (no precise location)
+                    </li>
+                    <li>
+                      • <strong>Device & Browser Info:</strong> To optimize site
+                      performance
+                    </li>
+                    <li>
+                      • <strong>Anonymized Data:</strong> IP addresses are
+                      masked for privacy
+                    </li>
+                  </ul>
+                  <p className="text-xs text-gray-600 dark:text-gray-400 mt-2">
+                    <strong>Note:</strong> We only use Google Analytics if you
+                    explicitly consent via our cookie banner. You can decline
+                    and still use our site fully.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Cookies Section */}
+          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 border border-gray-200/60 dark:border-gray-600/50">
+            <div className="flex items-center gap-2 mb-6">
+              <Cookie className="w-5 h-5 text-techbrew-orange" />
+              <h2 className="text-2xl font-poppins font-bold text-gray-900 dark:text-gray-100">
+                Cookies & Tracking (Your Choice)
+              </h2>
+            </div>
+
+            <div className="space-y-4 text-gray-700 dark:text-gray-300">
+              <p className="font-inter">
+                We use cookies and similar technologies to improve your
+                experience. Here's what we use and why:
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="space-y-4">
+                  <h4 className="font-medium text-green-600 dark:text-green-400">
+                    Essential Cookies (Required):
+                  </h4>
+                  <ul className="space-y-2 text-sm">
+                    <li>
+                      • <strong>Theme Preference:</strong> Remember if you
+                      prefer dark mode
+                    </li>
+                    <li>
+                      • <strong>Cookie Consent:</strong> Remember your analytics
+                      choice
+                    </li>
+                    <li>
+                      • <strong>Site Functionality:</strong> Keep the site
+                      working properly
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="space-y-4">
+                  <h4 className="font-medium text-blue-600 dark:text-blue-400">
+                    Analytics Cookies (Optional):
+                  </h4>
+                  <ul className="space-y-2 text-sm">
+                    <li>
+                      • <strong>Google Analytics:</strong> Page views and bounce
+                      rates
+                    </li>
+                    <li>
+                      • <strong>Performance Data:</strong> Site speed and usage
+                      patterns
+                    </li>
+                    <li>
+                      • <strong>Anonymous Only:</strong> No personal
+                      identification
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="bg-techbrew-teal/10 border border-techbrew-teal/30 p-4 rounded-xl">
+                <h4 className="font-medium text-gray-900 dark:text-gray-100 mb-2">
+                  🍪 Your Cookie Choices:
+                </h4>
+                <div className="space-y-2 text-sm">
+                  <p>
+                    • <strong>Essential cookies:</strong> Always active
+                    (required for site function)
+                  </p>
+                  <p>
+                    • <strong>Analytics cookies:</strong> Only with your
+                    explicit consent
+                  </p>
+                  <p>
+                    • <strong>Change anytime:</strong> Clear browser data to
+                    reset your choices
+                  </p>
+                  <p>
+                    • <strong>No penalties:</strong> Declining analytics won't
+                    affect your experience
+                  </p>
                 </div>
               </div>
             </div>

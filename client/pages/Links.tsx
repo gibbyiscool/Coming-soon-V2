@@ -83,7 +83,7 @@ export default function Links() {
     {
       title: "Follow on LinkedIn",
       description: "Professional updates & networking",
-      href: "www.linkedin.com/company/techbrewcafe",
+      href: "https://www.linkedin.com/company/techbrewcafe",
       icon: Linkedin,
       color: "from-blue-600 to-blue-800",
       external: true,
