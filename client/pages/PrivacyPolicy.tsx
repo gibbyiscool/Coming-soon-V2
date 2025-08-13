@@ -258,6 +258,29 @@ export default function PrivacyPolicy() {
                     </li>
                   </ul>
                 </div>
+
+                <div className="bg-blue-50/50 dark:bg-blue-900/20 p-4 rounded-xl border border-blue-200/50 dark:border-blue-800/50">
+                  <h4 className="font-medium text-gray-900 dark:text-gray-100 mb-2">
+                    📊 Google Analytics (With Your Consent):
+                  </h4>
+                  <ul className="space-y-1 text-sm">
+                    <li>
+                      • <strong>Page Views & Bounce Rate:</strong> How people use our site
+                    </li>
+                    <li>
+                      • <strong>General Location:</strong> City/region level only (no precise location)
+                    </li>
+                    <li>
+                      • <strong>Device & Browser Info:</strong> To optimize site performance
+                    </li>
+                    <li>
+                      • <strong>Anonymized Data:</strong> IP addresses are masked for privacy
+                    </li>
+                  </ul>
+                  <p className="text-xs text-gray-600 dark:text-gray-400 mt-2">
+                    <strong>Note:</strong> We only use Google Analytics if you explicitly consent via our cookie banner. You can decline and still use our site fully.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
