@@ -12,6 +12,7 @@ import NotFound from "./pages/NotFound";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import InvestorPortal from "./pages/InvestorPortal";
+import Links from "./pages/Links";
 
 const queryClient = new QueryClient();
 
