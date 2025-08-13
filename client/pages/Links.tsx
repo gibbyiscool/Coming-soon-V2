@@ -1,21 +1,66 @@
 import { Link } from "react-router-dom";
-import { 
-  ArrowLeft, 
-  Coffee, 
-  Linkedin, 
-  Instagram, 
-  Youtube, 
-  Mail, 
-  Shield, 
-  FileText, 
-  DollarSign,
+import { useState } from "react";
+import {
+  ArrowLeft,
+  Coffee,
+  Linkedin,
+  Instagram,
+  Youtube,
+  Mail,
   ExternalLink,
   MapPin,
-  Calendar
+  Calendar,
+  X
 } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
 
 export default function Links() {
+  const [showModal, setShowModal] = useState(false);
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [message, setMessage] = useState("");
+
+  const handleEmailSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      setStatus("error");
+      setMessage("Please enter a valid email address.");
+      return;
+    }
+
+    setStatus("sending");
+    setMessage("");
+
+    try {
+      const requestBody: EmailSignupRequest = { email };
+      const response = await fetch("/api/email-signup", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(requestBody),
+      });
+
+      const data: EmailSignupResponse = await response.json();
+
+      if (data.success) {
+        setStatus("success");
+        setMessage(data.message);
+        setEmail(""); // Clear the form on success
+      } else {
+        setStatus("error");
+        setMessage(data.error || "Failed to sign up. Please try again.");
+        console.error("Email signup failed:", data.error);
+      }
+    } catch (error) {
+      setStatus("error");
+      setMessage("Network error. Please check your connection and try again.");
+      console.error("Email signup error:", error);
+    }
+  };
+
   const linkItems = [
     {
       title: "Visit Our Website",
@@ -23,7 +68,8 @@ export default function Links() {
       href: "/",
       icon: Coffee,
       color: "from-techbrew-purple to-techbrew-teal",
-      external: false
+      external: false,
+      action: null
     },
     {
       title: "Follow on LinkedIn",
@@ -31,7 +77,8 @@ export default function Links() {
       href: "www.linkedin.com/company/techbrewcafe",
       icon: Linkedin,
       color: "from-blue-600 to-blue-800",
-      external: true
+      external: true,
+      action: null
     },
     {
       title: "Watch on YouTube",
@@ -39,7 +86,8 @@ export default function Links() {
       href: "https://www.youtube.com/channel/UCBCEy5sg1oRHwDWMXMyhyhg",
       icon: Youtube,
       color: "from-red-600 to-red-800",
-      external: true
+      external: true,
+      action: null
     },
     {
       title: "Follow on Instagram",
@@ -47,39 +95,17 @@ export default function Links() {
       href: "https://www.instagram.com/techbrewlab",
       icon: Instagram,
       color: "from-purple-600 via-pink-600 to-orange-600",
-      external: true
+      external: true,
+      action: null
     },
     {
       title: "Join Our Newsletter",
       description: "Get launch updates & early access",
-      href: "/#email-signup",
+      href: "#",
       icon: Mail,
       color: "from-techbrew-teal to-techbrew-orange",
-      external: false
-    },
-    {
-      title: "Investor Portal",
-      description: "Investment opportunities & information",
-      href: "https://invest.techbrewlab.com",
-      icon: DollarSign,
-      color: "from-green-600 to-green-800",
-      external: true
-    },
-    {
-      title: "Privacy Policy",
-      description: "How we protect your data",
-      href: "/privacy",
-      icon: Shield,
-      color: "from-gray-600 to-gray-800",
-      external: false
-    },
-    {
-      title: "Terms of Service",
-      description: "The legal stuff (but fun to read)",
-      href: "/terms",
-      icon: FileText,
-      color: "from-gray-600 to-gray-800",
-      external: false
+      external: false,
+      action: () => setShowModal(true)
     }
   ];
 
