@@ -380,7 +380,6 @@ export default function TermsOfService() {
               <div className="bg-gray-50/50 dark:bg-gray-700/30 p-4 rounded-xl">
                 <div className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
                   <p>📧 legal@techbrewlab.com (monitored by humans, not bots)</p>
-                  <p>📍 TBD, TBD, Nashville, TN</p>
                   <p>☕ Or just wait for us to open and ask our baristas (they'll probably redirect you to email)</p>
                 </div>
               </div>
