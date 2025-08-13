@@ -90,8 +90,35 @@
     @apply border-border;
   }
 
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  html {
+    height: 100%;
+    /* Prevent iOS Safari bounce scroll */
+    position: fixed;
+    width: 100%;
+  }
+
   body {
     @apply bg-background text-foreground font-inter;
+    /* Use dynamic viewport height for mobile */
+    min-height: 100vh;
+    min-height: 100dvh;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
   }
 }
 

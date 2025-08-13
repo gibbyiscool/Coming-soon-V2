@@ -10,7 +10,7 @@ export default function InvestorPortal() {
     company: "",
     phone: "",
     investmentAmount: "",
-    message: ""
+    message: "",
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -19,18 +19,22 @@ export default function InvestorPortal() {
     // Handle form submission here
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >,
+  ) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
+    <div className="min-h-screen min-h-[100dvh] w-full bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
       <ThemeToggle />
-      
+
       <div className="max-w-4xl mx-auto px-4 py-16">
         {/* Back Button */}
-        <Link 
-          to="/" 
+        <Link
+          to="/"
           className="inline-flex items-center gap-2 text-white/80 dark:text-gray-300 hover:text-white dark:hover:text-gray-100 mb-8 transition-colors focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -52,14 +56,16 @@ export default function InvestorPortal() {
 
         {/* Content */}
         <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 border border-white/20 dark:border-gray-600/50">
-          
           {/* Disclaimer */}
           <div className="bg-techbrew-orange/20 dark:bg-techbrew-orange/30 rounded-xl p-6 mb-8 border border-techbrew-orange/30">
             <h2 className="text-xl font-poppins font-bold text-white dark:text-gray-100 mb-3">
               Investment Disclaimer
             </h2>
             <p className="text-white/90 dark:text-gray-200 font-inter text-sm leading-relaxed">
-              This portal is for qualified investors only. Investment opportunities are subject to securities regulations and are available only to accredited investors. This form does not constitute an offer to sell securities.
+              This portal is for qualified investors only. Investment
+              opportunities are subject to securities regulations and are
+              available only to accredited investors. This form does not
+              constitute an offer to sell securities.
             </p>
           </div>
 
@@ -67,7 +73,10 @@ export default function InvestorPortal() {
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <label htmlFor="name" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+                <label
+                  htmlFor="name"
+                  className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+                >
                   Full Name *
                 </label>
                 <input
@@ -83,7 +92,10 @@ export default function InvestorPortal() {
               </div>
 
               <div>
-                <label htmlFor="email" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+                <label
+                  htmlFor="email"
+                  className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+                >
                   Email Address *
                 </label>
                 <input
@@ -99,7 +111,10 @@ export default function InvestorPortal() {
               </div>
 
               <div>
-                <label htmlFor="company" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+                <label
+                  htmlFor="company"
+                  className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+                >
                   Company/Organization
                 </label>
                 <input
@@ -114,7 +129,10 @@ export default function InvestorPortal() {
               </div>
 
               <div>
-                <label htmlFor="phone" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+                <label
+                  htmlFor="phone"
+                  className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+                >
                   Phone Number
                 </label>
                 <input
@@ -130,7 +148,10 @@ export default function InvestorPortal() {
             </div>
 
             <div>
-              <label htmlFor="investmentAmount" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+              <label
+                htmlFor="investmentAmount"
+                className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+              >
                 Investment Interest Range
               </label>
               <select
@@ -149,7 +170,10 @@ export default function InvestorPortal() {
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-white dark:text-gray-100 font-inter font-medium mb-2">
+              <label
+                htmlFor="message"
+                className="block text-white dark:text-gray-100 font-inter font-medium mb-2"
+              >
                 Message *
               </label>
               <textarea
@@ -175,7 +199,8 @@ export default function InvestorPortal() {
           {/* Additional Info */}
           <div className="mt-8 pt-8 border-t border-white/20 dark:border-gray-600/50">
             <p className="text-sm text-white/70 dark:text-gray-400 font-inter text-center">
-              All inquiries are reviewed by our team. Qualified investors will be contacted within 5-7 business days.
+              All inquiries are reviewed by our team. Qualified investors will
+              be contacted within 5-7 business days.
             </p>
           </div>
         </div>
