@@ -99,6 +99,15 @@ export default function Links() {
       action: null
     },
     {
+    title: "View Tik Tok",
+    description: "Updates on new Coffee Flavors",
+      href: "https://www.tiktok.com/@techbrewlab",
+    icon: TikTok,
+    color: "from-purple-600 via-pink-600 to-orange-600",
+    external: true,
+    action: null
+    },
+    {
       title: "Join Our Newsletter",
       description: "Get launch updates & early access",
       href: "#",
