@@ -423,7 +423,7 @@ export default function Index() {
                     <Instagram className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
-                    href="https://tiktok.com/@techbrew"
+                    href="https://www.tiktok.com/@techbrewlab"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
