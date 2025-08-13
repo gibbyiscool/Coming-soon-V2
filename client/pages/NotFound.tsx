@@ -58,7 +58,10 @@ const NotFound = () => {
       </a>
 
       {/* 404 Content */}
-      <div className="relative z-10 min-h-screen flex items-center justify-center px-4" id="main-content">
+      <div
+        className="relative z-10 min-h-screen flex items-center justify-center px-4"
+        id="main-content"
+      >
         <div className="max-w-2xl mx-auto text-center">
           {/* Logo */}
           <div className="mb-8 flex justify-center animate-in fade-in slide-in-from-top-2 duration-500">
@@ -90,8 +93,9 @@ const NotFound = () => {
 
             {/* Description */}
             <p className="text-gray-700 dark:text-gray-300 text-lg mb-8 font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-600">
-              The page you're looking for doesn't exist. Maybe it's still brewing, or perhaps it spilled over. 
-              Let's get you back to something warm and familiar.
+              The page you're looking for doesn't exist. Maybe it's still
+              brewing, or perhaps it spilled over. Let's get you back to
+              something warm and familiar.
             </p>
 
             {/* Action Buttons */}
@@ -101,9 +105,9 @@ const NotFound = () => {
                 className="inline-flex items-center gap-2 px-6 py-3 font-semibold text-white transition focus:outline-none focus:ring-2 focus:ring-techbrew-purple focus:ring-offset-2 focus:ring-offset-transparent disabled:opacity-60 transform hover:scale-105 rounded-xl"
                 style={{ background: "#7A4AFF" }}
               >
-                <span 
-                  className="absolute inset-0 rounded-xl" 
-                  style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }} 
+                <span
+                  className="absolute inset-0 rounded-xl"
+                  style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }}
                 />
                 <span className="relative flex items-center gap-2">
                   <Home className="w-4 h-4" />
@@ -123,7 +127,10 @@ const NotFound = () => {
             {/* Additional Info */}
             <div className="mt-8 pt-6 border-t border-gray-300/50 dark:border-gray-600/50 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-900">
               <p className="text-sm text-gray-600 dark:text-gray-400 font-inter">
-                Attempted to access: <code className="bg-gray-200/50 dark:bg-gray-700/50 px-2 py-1 rounded text-xs font-mono">{location.pathname}</code>
+                Attempted to access:{" "}
+                <code className="bg-gray-200/50 dark:bg-gray-700/50 px-2 py-1 rounded text-xs font-mono">
+                  {location.pathname}
+                </code>
               </p>
             </div>
           </div>

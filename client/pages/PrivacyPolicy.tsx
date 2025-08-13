@@ -1,5 +1,14 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Shield, Eye, Coffee, Database, Lock, UserX, AlertCircle } from "lucide-react";
+import {
+  ArrowLeft,
+  Shield,
+  Eye,
+  Coffee,
+  Database,
+  Lock,
+  UserX,
+  AlertCircle,
+} from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export default function PrivacyPolicy() {
@@ -37,8 +46,8 @@ export default function PrivacyPolicy() {
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 py-16">
         {/* Back Button */}
-        <Link 
-          to="/" 
+        <Link
+          to="/"
           className="inline-flex items-center gap-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 mb-8 transition-colors focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -76,7 +85,7 @@ export default function PrivacyPolicy() {
               <AlertCircle className="w-6 h-6 text-red-500" />
             </div>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="space-y-4">
               <h3 className="font-semibold text-red-600 dark:text-red-400 text-center mb-4">
@@ -129,8 +138,8 @@ export default function PrivacyPolicy() {
             <div className="bg-techbrew-orange/10 border border-techbrew-orange/30 p-4 rounded-xl">
               <p className="text-gray-900 dark:text-gray-100 font-medium">
                 🎯 <strong>The Bottom Line:</strong> We're in the coffee
-                business, not the surveillance business. Your data helps us
-                make better lattes, not ad targeting algorithms.
+                business, not the surveillance business. Your data helps us make
+                better lattes, not ad targeting algorithms.
               </p>
             </div>
           </div>
@@ -144,7 +153,7 @@ export default function PrivacyPolicy() {
               The No-BS Summary
             </h2>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center">
               <Lock className="w-8 h-8 mx-auto mb-2 text-techbrew-purple" />
@@ -152,8 +161,8 @@ export default function PrivacyPolicy() {
                 We Don't Sell Your Data
               </h3>
               <p className="text-sm text-gray-700 dark:text-gray-300">
-                Unlike the tech giants, we're not in the surveillance
-                capitalism business.
+                Unlike the tech giants, we're not in the surveillance capitalism
+                business.
               </p>
             </div>
             <div className="text-center">
@@ -162,8 +171,8 @@ export default function PrivacyPolicy() {
                 Minimal Data Collection
               </h3>
               <p className="text-sm text-gray-700 dark:text-gray-300">
-                We actively try to collect and store as little as possible.
-                Less is more.
+                We actively try to collect and store as little as possible. Less
+                is more.
               </p>
             </div>
             <div className="text-center">
@@ -172,8 +181,8 @@ export default function PrivacyPolicy() {
                 Easy Deletion
               </h3>
               <p className="text-sm text-gray-700 dark:text-gray-300">
-                We're genuinely happy to delete your data because we
-                actually care.
+                We're genuinely happy to delete your data because we actually
+                care.
               </p>
             </div>
             <div className="text-center">
@@ -199,11 +208,12 @@ export default function PrivacyPolicy() {
                 What Data We Collect (And We're Not Creeps About It)
               </h2>
             </div>
-            
+
             <div className="space-y-6 text-gray-700 dark:text-gray-300">
               <p className="font-inter">
-                Look, we get it. Everyone's collecting your data these days.
-                The difference? We only collect what we actually need for our coming soon page and future coffee shop experience.
+                Look, we get it. Everyone's collecting your data these days. The
+                difference? We only collect what we actually need for our coming
+                soon page and future coffee shop experience.
               </p>
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -212,9 +222,18 @@ export default function PrivacyPolicy() {
                     📧 Email Information:
                   </h4>
                   <ul className="space-y-1 text-sm">
-                    <li>• <strong>Email Address:</strong> For launch updates and notifications</li>
-                    <li>• <strong>Subscription Status:</strong> To remember if you're signed up</li>
-                    <li>• <strong>Signup Date:</strong> To track our growth (anonymized)</li>
+                    <li>
+                      • <strong>Email Address:</strong> For launch updates and
+                      notifications
+                    </li>
+                    <li>
+                      • <strong>Subscription Status:</strong> To remember if
+                      you're signed up
+                    </li>
+                    <li>
+                      • <strong>Signup Date:</strong> To track our growth
+                      (anonymized)
+                    </li>
                   </ul>
                 </div>
 
@@ -223,10 +242,20 @@ export default function PrivacyPolicy() {
                     📱 Basic Usage Data:
                   </h4>
                   <ul className="space-y-1 text-sm">
-                    <li>• <strong>Page Views:</strong> Which pages you visit on our site</li>
-                    <li>• <strong>Session Duration:</strong> How long you stay</li>
-                    <li>• <strong>Device Type:</strong> Mobile, desktop, or tablet</li>
-                    <li>• <strong>IP Address:</strong> For security (anonymized after 30 days)</li>
+                    <li>
+                      • <strong>Page Views:</strong> Which pages you visit on
+                      our site
+                    </li>
+                    <li>
+                      • <strong>Session Duration:</strong> How long you stay
+                    </li>
+                    <li>
+                      • <strong>Device Type:</strong> Mobile, desktop, or tablet
+                    </li>
+                    <li>
+                      • <strong>IP Address:</strong> For security (anonymized
+                      after 30 days)
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -241,10 +270,11 @@ export default function PrivacyPolicy() {
                 How We Use Your Data (Spoiler: Not For Evil)
               </h2>
             </div>
-            
+
             <div className="space-y-4 text-gray-700 dark:text-gray-300">
               <p className="font-inter">
-                We use your data for exactly what you'd expect from a coming soon coffee shop:
+                We use your data for exactly what you'd expect from a coming
+                soon coffee shop:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -285,10 +315,11 @@ export default function PrivacyPolicy() {
                 Your Rights (You Have More Power Than You Think)
               </h2>
             </div>
-            
+
             <div className="space-y-4 text-gray-700 dark:text-gray-300">
               <p className="font-inter">
-                Under privacy laws (GDPR, CCPA, etc.), you have rights. Here's what you can do:
+                Under privacy laws (GDPR, CCPA, etc.), you have rights. Here's
+                what you can do:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -297,10 +328,22 @@ export default function PrivacyPolicy() {
                     Access & Control:
                   </h4>
                   <ul className="space-y-2 text-sm">
-                    <li>• <strong>See Your Data:</strong> Download everything we have about you</li>
-                    <li>• <strong>Correct Mistakes:</strong> Update incorrect information</li>
-                    <li>• <strong>Delete Everything:</strong> Right to be forgotten</li>
-                    <li>• <strong>Data Portability:</strong> Take your data elsewhere</li>
+                    <li>
+                      • <strong>See Your Data:</strong> Download everything we
+                      have about you
+                    </li>
+                    <li>
+                      • <strong>Correct Mistakes:</strong> Update incorrect
+                      information
+                    </li>
+                    <li>
+                      • <strong>Delete Everything:</strong> Right to be
+                      forgotten
+                    </li>
+                    <li>
+                      • <strong>Data Portability:</strong> Take your data
+                      elsewhere
+                    </li>
                   </ul>
                 </div>
 
@@ -309,10 +352,21 @@ export default function PrivacyPolicy() {
                     Communication:
                   </h4>
                   <ul className="space-y-2 text-sm">
-                    <li>• <strong>Unsubscribe:</strong> Easy one-click unsubscribe</li>
-                    <li>• <strong>Withdraw Consent:</strong> Change your mind anytime</li>
-                    <li>• <strong>Object to Processing:</strong> Say no to certain uses</li>
-                    <li>• <strong>File Complaints:</strong> Contact authorities if needed</li>
+                    <li>
+                      • <strong>Unsubscribe:</strong> Easy one-click unsubscribe
+                    </li>
+                    <li>
+                      • <strong>Withdraw Consent:</strong> Change your mind
+                      anytime
+                    </li>
+                    <li>
+                      • <strong>Object to Processing:</strong> Say no to certain
+                      uses
+                    </li>
+                    <li>
+                      • <strong>File Complaints:</strong> Contact authorities if
+                      needed
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -322,7 +376,12 @@ export default function PrivacyPolicy() {
                   🚀 How to Exercise Your Rights:
                 </h4>
                 <div className="space-y-2 text-sm">
-                  <p>• Email us at <span className="text-techbrew-teal font-semibold">privacy@techbrewlab.com</span></p>
+                  <p>
+                    • Email us at{" "}
+                    <span className="text-techbrew-teal font-semibold">
+                      privacy@techbrewlab.com
+                    </span>
+                  </p>
                   <p>• Response time: Within 30 days (usually much faster)</p>
                 </div>
               </div>
@@ -334,11 +393,11 @@ export default function PrivacyPolicy() {
             <h2 className="text-2xl font-poppins font-bold text-gray-900 dark:text-gray-100 text-center mb-6">
               Questions? Concerns? Existential Dread?
             </h2>
-            
+
             <div className="text-center space-y-6">
               <p className="text-gray-700 dark:text-gray-300 font-inter">
-                If you made it this far, you deserve a coffee on us. If you
-                have privacy questions, we're here to help:
+                If you made it this far, you deserve a coffee on us. If you have
+                privacy questions, we're here to help:
               </p>
 
               <div className="bg-gray-50/50 dark:bg-gray-700/30 p-4 rounded-xl">
@@ -370,8 +429,8 @@ export default function PrivacyPolicy() {
         <div className="text-center mt-12 pt-8 border-t border-gray-300/50 dark:border-gray-600/50">
           <div className="space-y-4">
             <p className="text-sm text-gray-600 dark:text-gray-400 font-inter">
-              This policy was last updated on {new Date().toLocaleDateString()}. Changes will
-              be announced via email, not interpretive dance.
+              This policy was last updated on {new Date().toLocaleDateString()}.
+              Changes will be announced via email, not interpretive dance.
             </p>
             <p className="text-xs text-gray-500 dark:text-gray-400">
               Effective Date: {new Date().toLocaleDateString()} | Version 1.0
@@ -382,9 +441,9 @@ export default function PrivacyPolicy() {
                 className="inline-flex items-center justify-center px-6 py-3 font-semibold text-white transition focus:outline-none focus:ring-2 focus:ring-techbrew-purple focus:ring-offset-2 focus:ring-offset-transparent disabled:opacity-60 transform hover:scale-105 rounded-xl"
                 style={{ background: "#7A4AFF" }}
               >
-                <span 
-                  className="absolute inset-0 rounded-xl" 
-                  style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }} 
+                <span
+                  className="absolute inset-0 rounded-xl"
+                  style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }}
                 />
                 <span className="relative">I'm Satisfied (Privacy-wise)</span>
               </Link>
