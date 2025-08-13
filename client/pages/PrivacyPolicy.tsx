@@ -266,20 +266,26 @@ export default function PrivacyPolicy() {
                   </h4>
                   <ul className="space-y-1 text-sm">
                     <li>
-                      • <strong>Page Views & Bounce Rate:</strong> How people use our site
+                      • <strong>Page Views & Bounce Rate:</strong> How people
+                      use our site
                     </li>
                     <li>
-                      • <strong>General Location:</strong> City/region level only (no precise location)
+                      • <strong>General Location:</strong> City/region level
+                      only (no precise location)
                     </li>
                     <li>
-                      • <strong>Device & Browser Info:</strong> To optimize site performance
+                      • <strong>Device & Browser Info:</strong> To optimize site
+                      performance
                     </li>
                     <li>
-                      • <strong>Anonymized Data:</strong> IP addresses are masked for privacy
+                      • <strong>Anonymized Data:</strong> IP addresses are
+                      masked for privacy
                     </li>
                   </ul>
                   <p className="text-xs text-gray-600 dark:text-gray-400 mt-2">
-                    <strong>Note:</strong> We only use Google Analytics if you explicitly consent via our cookie banner. You can decline and still use our site fully.
+                    <strong>Note:</strong> We only use Google Analytics if you
+                    explicitly consent via our cookie banner. You can decline
+                    and still use our site fully.
                   </p>
                 </div>
               </div>
@@ -297,7 +303,8 @@ export default function PrivacyPolicy() {
 
             <div className="space-y-4 text-gray-700 dark:text-gray-300">
               <p className="font-inter">
-                We use cookies and similar technologies to improve your experience. Here's what we use and why:
+                We use cookies and similar technologies to improve your
+                experience. Here's what we use and why:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -306,9 +313,18 @@ export default function PrivacyPolicy() {
                     Essential Cookies (Required):
                   </h4>
                   <ul className="space-y-2 text-sm">
-                    <li>• <strong>Theme Preference:</strong> Remember if you prefer dark mode</li>
-                    <li>• <strong>Cookie Consent:</strong> Remember your analytics choice</li>
-                    <li>• <strong>Site Functionality:</strong> Keep the site working properly</li>
+                    <li>
+                      • <strong>Theme Preference:</strong> Remember if you
+                      prefer dark mode
+                    </li>
+                    <li>
+                      • <strong>Cookie Consent:</strong> Remember your analytics
+                      choice
+                    </li>
+                    <li>
+                      • <strong>Site Functionality:</strong> Keep the site
+                      working properly
+                    </li>
                   </ul>
                 </div>
 
@@ -317,9 +333,18 @@ export default function PrivacyPolicy() {
                     Analytics Cookies (Optional):
                   </h4>
                   <ul className="space-y-2 text-sm">
-                    <li>• <strong>Google Analytics:</strong> Page views and bounce rates</li>
-                    <li>• <strong>Performance Data:</strong> Site speed and usage patterns</li>
-                    <li>• <strong>Anonymous Only:</strong> No personal identification</li>
+                    <li>
+                      • <strong>Google Analytics:</strong> Page views and bounce
+                      rates
+                    </li>
+                    <li>
+                      • <strong>Performance Data:</strong> Site speed and usage
+                      patterns
+                    </li>
+                    <li>
+                      • <strong>Anonymous Only:</strong> No personal
+                      identification
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -329,10 +354,22 @@ export default function PrivacyPolicy() {
                   🍪 Your Cookie Choices:
                 </h4>
                 <div className="space-y-2 text-sm">
-                  <p>• <strong>Essential cookies:</strong> Always active (required for site function)</p>
-                  <p>• <strong>Analytics cookies:</strong> Only with your explicit consent</p>
-                  <p>• <strong>Change anytime:</strong> Clear browser data to reset your choices</p>
-                  <p>• <strong>No penalties:</strong> Declining analytics won't affect your experience</p>
+                  <p>
+                    • <strong>Essential cookies:</strong> Always active
+                    (required for site function)
+                  </p>
+                  <p>
+                    • <strong>Analytics cookies:</strong> Only with your
+                    explicit consent
+                  </p>
+                  <p>
+                    • <strong>Change anytime:</strong> Clear browser data to
+                    reset your choices
+                  </p>
+                  <p>
+                    • <strong>No penalties:</strong> Declining analytics won't
+                    affect your experience
+                  </p>
                 </div>
               </div>
             </div>

@@ -8,7 +8,7 @@ export default function CookieBanner() {
 
   useEffect(() => {
     // Check if user has already made a choice
-    const consent = localStorage.getItem('cookieConsent');
+    const consent = localStorage.getItem("cookieConsent");
     if (!consent) {
       // Show banner after a short delay for better UX
       setTimeout(() => {
@@ -19,18 +19,18 @@ export default function CookieBanner() {
   }, []);
 
   const handleAccept = () => {
-    localStorage.setItem('cookieConsent', 'accepted');
-    
+    localStorage.setItem("cookieConsent", "accepted");
+
     // Load Google Analytics
     if (window.loadGoogleAnalytics) {
       window.loadGoogleAnalytics();
     }
-    
+
     closeBanner();
   };
 
   const handleDecline = () => {
-    localStorage.setItem('cookieConsent', 'declined');
+    localStorage.setItem("cookieConsent", "declined");
     closeBanner();
   };
 
@@ -42,9 +42,9 @@ export default function CookieBanner() {
   if (!showBanner) return null;
 
   return (
-    <div 
+    <div
       className={`fixed bottom-0 left-0 right-0 z-50 p-4 transition-all duration-300 ${
-        isVisible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
+        isVisible ? "translate-y-0 opacity-100" : "translate-y-full opacity-0"
       }`}
     >
       <div className="max-w-6xl mx-auto">
@@ -61,9 +61,11 @@ export default function CookieBanner() {
                 We use cookies to improve your experience
               </h3>
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter mb-4">
-                We use Google Analytics to understand how visitors interact with our site. This helps us improve TechBrew before we open. We only track page views and basic usage - no personal information.{" "}
-                <Link 
-                  to="/privacy" 
+                We use Google Analytics to understand how visitors interact with
+                our site. This helps us improve TechBrew before we open. We only
+                track page views and basic usage - no personal information.{" "}
+                <Link
+                  to="/privacy"
                   className="text-techbrew-teal hover:underline font-medium"
                 >
                   Learn more in our Privacy Policy
@@ -79,7 +81,7 @@ export default function CookieBanner() {
                   <Check className="w-4 h-4" />
                   Accept Analytics
                 </button>
-                
+
                 <button
                   onClick={handleDecline}
                   className="inline-flex items-center gap-2 px-4 py-2 border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 font-semibold rounded-xl hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-offset-2"

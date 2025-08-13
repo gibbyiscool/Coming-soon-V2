@@ -73,29 +73,31 @@
     <script>
       // Initialize dataLayer before any GA code
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
 
       // Load Google Analytics only after user consent
-      window.loadGoogleAnalytics = function() {
+      window.loadGoogleAnalytics = function () {
         if (window.gtag && window.GA_LOADED) return; // Prevent double loading
 
-        const script = document.createElement('script');
+        const script = document.createElement("script");
         script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-GW2KRK09M9';
+        script.src = "https://www.googletagmanager.com/gtag/js?id=G-GW2KRK09M9";
         document.head.appendChild(script);
 
-        script.onload = function() {
-          gtag('js', new Date());
-          gtag('config', 'G-GW2KRK09M9', {
-            'anonymize_ip': true,
-            'cookie_flags': 'SameSite=None;Secure'
+        script.onload = function () {
+          gtag("js", new Date());
+          gtag("config", "G-GW2KRK09M9", {
+            anonymize_ip: true,
+            cookie_flags: "SameSite=None;Secure",
           });
           window.GA_LOADED = true;
         };
       };
 
       // Check for existing consent
-      if (localStorage.getItem('cookieConsent') === 'accepted') {
+      if (localStorage.getItem("cookieConsent") === "accepted") {
         window.loadGoogleAnalytics();
       }
     </script>
