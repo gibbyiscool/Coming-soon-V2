@@ -1,0 +1,253 @@
+import { Link } from "react-router-dom";
+import { 
+  ArrowLeft, 
+  Coffee, 
+  Linkedin, 
+  Instagram, 
+  Youtube, 
+  Mail, 
+  Shield, 
+  FileText, 
+  DollarSign,
+  ExternalLink,
+  MapPin,
+  Calendar
+} from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
+
+export default function Links() {
+  const linkItems = [
+    {
+      title: "Visit Our Website",
+      description: "Learn about TechBrew & sign up for updates",
+      href: "/",
+      icon: Coffee,
+      color: "from-techbrew-purple to-techbrew-teal",
+      external: false
+    },
+    {
+      title: "Follow on LinkedIn",
+      description: "Professional updates & networking",
+      href: "www.linkedin.com/company/techbrewcafe",
+      icon: Linkedin,
+      color: "from-blue-600 to-blue-800",
+      external: true
+    },
+    {
+      title: "Watch on YouTube",
+      description: "Behind the scenes & tech tutorials",
+      href: "https://www.youtube.com/channel/UCBCEy5sg1oRHwDWMXMyhyhg",
+      icon: Youtube,
+      color: "from-red-600 to-red-800",
+      external: true
+    },
+    {
+      title: "Follow on Instagram",
+      description: "Coffee pics & Nashville vibes",
+      href: "https://www.instagram.com/techbrewlab",
+      icon: Instagram,
+      color: "from-purple-600 via-pink-600 to-orange-600",
+      external: true
+    },
+    {
+      title: "Join Our Newsletter",
+      description: "Get launch updates & early access",
+      href: "/#email-signup",
+      icon: Mail,
+      color: "from-techbrew-teal to-techbrew-orange",
+      external: false
+    },
+    {
+      title: "Investor Portal",
+      description: "Investment opportunities & information",
+      href: "https://invest.techbrewlab.com",
+      icon: DollarSign,
+      color: "from-green-600 to-green-800",
+      external: true
+    },
+    {
+      title: "Privacy Policy",
+      description: "How we protect your data",
+      href: "/privacy",
+      icon: Shield,
+      color: "from-gray-600 to-gray-800",
+      external: false
+    },
+    {
+      title: "Terms of Service",
+      description: "The legal stuff (but fun to read)",
+      href: "/terms",
+      icon: FileText,
+      color: "from-gray-600 to-gray-800",
+      external: false
+    }
+  ];
+
+  const handleLinkClick = (href: string, external: boolean) => {
+    if (external) {
+      // Add https:// if it's missing
+      const url = href.startsWith('http') ? href : `https://${href}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-gray-100 dark:from-gray-900 dark:via-gray-800/90 dark:to-gray-800 transition-colors duration-300 relative overflow-hidden">
+      {/* Global Animated particles background */}
+      <div
+        className="fixed inset-0 overflow-hidden pointer-events-none"
+        aria-hidden="true"
+      >
+        <div
+          className="absolute w-96 h-96 bg-techbrew-purple/25 dark:bg-techbrew-purple/20 rounded-full blur-3xl particle-slow-pulse particle-float-h -top-48 -left-48"
+          style={{ animationDelay: "0s, 1s" }}
+        ></div>
+        <div
+          className="absolute w-64 h-64 bg-techbrew-teal/25 dark:bg-techbrew-teal/20 rounded-full blur-2xl particle-slow-pulse particle-float-v top-1/3 right-0"
+          style={{ animationDelay: "1s, 2s" }}
+        ></div>
+        <div
+          className="absolute w-80 h-80 bg-techbrew-orange/25 dark:bg-techbrew-orange/20 rounded-full blur-3xl particle-slow-pulse particle-float-d bottom-0 left-1/3"
+          style={{ animationDelay: "0.5s, 1.5s" }}
+        ></div>
+        <div
+          className="absolute w-72 h-72 bg-techbrew-purple/20 dark:bg-techbrew-purple/15 rounded-full blur-2xl particle-slow-pulse particle-float-c top-2/3 left-0"
+          style={{ animationDelay: "2s, 3s" }}
+        ></div>
+        <div
+          className="absolute w-60 h-60 bg-techbrew-teal/20 dark:bg-techbrew-teal/15 rounded-full blur-3xl particle-slow-pulse particle-float-h bottom-1/4 right-1/4"
+          style={{ animationDelay: "3s, 4s" }}
+        ></div>
+      </div>
+
+      {/* Theme Toggle */}
+      <ThemeToggle />
+
+      {/* Skip to main content link for accessibility */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-white text-black px-4 py-2 rounded-md z-50 focus:outline-none focus:ring-2 focus:ring-techbrew-teal"
+      >
+        Skip to main content
+      </a>
+
+      <div className="relative z-10 max-w-md mx-auto px-4 py-16" id="main-content">
+        {/* Back Button */}
+        <Link 
+          to="/" 
+          className="inline-flex items-center gap-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 mb-8 transition-colors focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          Back to Home
+        </Link>
+
+        {/* Profile Header */}
+        <div className="text-center mb-12">
+          {/* Logo */}
+          <div className="mb-6 flex justify-center animate-in fade-in slide-in-from-top-2 duration-500">
+            <img
+              src="https://bsslknboddfiqpqvvktj.supabase.co/storage/v1/object/sign/logo/Logo.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8yZjIwODY3NC01ODY2LTQ4ZWMtYjYwZi00ZjM4MDgzZGQyOWYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL0xvZ28ud2VicCIsImlhdCI6MTc1NTAzOTc0OSwiZXhwIjoxNzg2NTc1NzQ5fQ.Qi_JM9MyfdkMaZ2ejFbR7KudqKOkibiiTh65Cbl5Bag"
+              alt="TechBrew logo"
+              className="h-16 w-auto"
+            />
+          </div>
+
+          <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 font-poppins mb-3 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75">
+            @TechBrew
+          </h1>
+          
+          <p className="text-gray-700 dark:text-gray-300 text-lg font-inter mb-2 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150">
+            Nashville's Tech Café
+          </p>
+
+          <div className="flex items-center justify-center gap-2 text-gray-600 dark:text-gray-400 text-sm font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-225">
+            <MapPin className="w-4 h-4" />
+            <span>Innovation District, Nashville</span>
+          </div>
+
+          <div className="flex items-center justify-center gap-2 text-gray-600 dark:text-gray-400 text-sm font-inter mt-1 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
+            <Calendar className="w-4 h-4" />
+            <span>Opening Soon</span>
+          </div>
+
+          <p className="text-gray-600 dark:text-gray-400 text-sm font-inter mt-4 max-w-sm mx-auto animate-in fade-in slide-in-from-bottom-4 duration-700 delay-375">
+            Where innovation meets caffeine. A collaborative space for IT pros, gamers, and digital creators.
+          </p>
+        </div>
+
+        {/* Links */}
+        <div className="space-y-4 animate-in fade-in slide-in-from-bottom-6 duration-700 delay-450">
+          {linkItems.map((item, index) => {
+            const Icon = item.icon;
+            
+            if (item.external) {
+              return (
+                <button
+                  key={index}
+                  onClick={() => handleLinkClick(item.href, item.external)}
+                  className={`w-full group relative bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
+                >
+                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+                  
+                  <div className="relative flex items-center gap-4">
+                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                      <Icon className="w-6 h-6 text-white" />
+                    </div>
+                    
+                    <div className="flex-1 text-left">
+                      <h3 className="font-semibold text-gray-900 dark:text-gray-100 font-poppins text-base">
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-gray-600 dark:text-gray-400 font-inter">
+                        {item.description}
+                      </p>
+                    </div>
+                    
+                    <ExternalLink className="w-5 h-5 text-gray-400 dark:text-gray-500 group-hover:text-gray-600 dark:group-hover:text-gray-300 transition-colors flex-shrink-0" />
+                  </div>
+                </button>
+              );
+            } else {
+              return (
+                <Link
+                  key={index}
+                  to={item.href}
+                  className={`w-full group relative block bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
+                >
+                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+                  
+                  <div className="relative flex items-center gap-4">
+                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                      <Icon className="w-6 h-6 text-white" />
+                    </div>
+                    
+                    <div className="flex-1 text-left">
+                      <h3 className="font-semibold text-gray-900 dark:text-gray-100 font-poppins text-base">
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-gray-600 dark:text-gray-400 font-inter">
+                        {item.description}
+                      </p>
+                    </div>
+                    
+                    <div className="w-5 h-5 flex-shrink-0"></div>
+                  </div>
+                </Link>
+              );
+            }
+          })}
+        </div>
+
+        {/* Footer */}
+        <div className="text-center mt-12 pt-8 border-t border-gray-300/50 dark:border-gray-600/50 animate-in fade-in duration-700 delay-600">
+          <p className="text-xs text-gray-500 dark:text-gray-400 font-inter">
+            © 2025 TechBrew. All rights reserved.
+          </p>
+          <p className="text-xs text-gray-500 dark:text-gray-400 font-inter mt-1">
+            Nashville's future tech café ☕
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
