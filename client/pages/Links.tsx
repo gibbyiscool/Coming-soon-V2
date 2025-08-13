@@ -10,13 +10,13 @@ import {
   ExternalLink,
   MapPin,
   Calendar,
-  X
+  X,
 } from "lucide-react";
 
 // TikTok Icon Component
 const TikTok = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
-    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
   </svg>
 );
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -25,7 +25,9 @@ import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
 export default function Links() {
   const [showModal, setShowModal] = useState(false);
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [status, setStatus] = useState<
+    "idle" | "sending" | "success" | "error"
+  >("idle");
   const [message, setMessage] = useState("");
 
   const handleEmailSubmit = async (e: React.FormEvent) => {
@@ -76,7 +78,7 @@ export default function Links() {
       icon: Coffee,
       color: "from-techbrew-purple to-techbrew-teal",
       external: false,
-      action: null
+      action: null,
     },
     {
       title: "Follow on LinkedIn",
@@ -85,7 +87,7 @@ export default function Links() {
       icon: Linkedin,
       color: "from-blue-600 to-blue-800",
       external: true,
-      action: null
+      action: null,
     },
     {
       title: "Watch on YouTube",
@@ -94,7 +96,7 @@ export default function Links() {
       icon: Youtube,
       color: "from-red-600 to-red-800",
       external: true,
-      action: null
+      action: null,
     },
     {
       title: "Follow on Instagram",
@@ -103,7 +105,7 @@ export default function Links() {
       icon: Instagram,
       color: "from-purple-600 via-pink-600 to-orange-600",
       external: true,
-      action: null
+      action: null,
     },
     {
       title: "Follow on TikTok",
@@ -112,7 +114,7 @@ export default function Links() {
       icon: TikTok,
       color: "from-black to-gray-800",
       external: true,
-      action: null
+      action: null,
     },
     {
       title: "Join Our Newsletter",
@@ -121,15 +123,15 @@ export default function Links() {
       icon: Mail,
       color: "from-techbrew-teal to-techbrew-orange",
       external: false,
-      action: () => setShowModal(true)
-    }
+      action: () => setShowModal(true),
+    },
   ];
 
   const handleLinkClick = (href: string, external: boolean) => {
     if (external) {
       // Add https:// if it's missing
-      const url = href.startsWith('http') ? href : `https://${href}`;
-      window.open(url, '_blank', 'noopener,noreferrer');
+      const url = href.startsWith("http") ? href : `https://${href}`;
+      window.open(url, "_blank", "noopener,noreferrer");
     }
   };
 
@@ -173,10 +175,13 @@ export default function Links() {
         Skip to main content
       </a>
 
-      <div className="relative z-10 max-w-md mx-auto px-4 py-16" id="main-content">
+      <div
+        className="relative z-10 max-w-md mx-auto px-4 py-16"
+        id="main-content"
+      >
         {/* Back Button */}
-        <Link 
-          to="/" 
+        <Link
+          to="/"
           className="inline-flex items-center gap-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100 mb-8 transition-colors focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent rounded px-2 py-1"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -197,7 +202,7 @@ export default function Links() {
           <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 font-poppins mb-3 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75">
             @TechBrew
           </h1>
-          
+
           <p className="text-gray-700 dark:text-gray-300 text-lg font-inter mb-2 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150">
             Nashville's Tech Café
           </p>
@@ -213,7 +218,8 @@ export default function Links() {
           </div>
 
           <p className="text-gray-600 dark:text-gray-400 text-sm font-inter mt-4 max-w-sm mx-auto animate-in fade-in slide-in-from-bottom-4 duration-700 delay-375">
-            Where innovation meets caffeine. A collaborative space for IT pros, gamers, and digital creators.
+            Where innovation meets caffeine. A collaborative space for IT pros,
+            gamers, and digital creators.
           </p>
         </div>
 
@@ -230,10 +236,14 @@ export default function Links() {
                   onClick={item.action}
                   className={`w-full group relative bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+                  <div
+                    className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}
+                  ></div>
 
                   <div className="relative flex items-center gap-4">
-                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                    <div
+                      className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}
+                    >
                       <Icon className="w-6 h-6 text-white" />
                     </div>
 
@@ -257,10 +267,14 @@ export default function Links() {
                   onClick={() => handleLinkClick(item.href, item.external)}
                   className={`w-full group relative bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+                  <div
+                    className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}
+                  ></div>
 
                   <div className="relative flex items-center gap-4">
-                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                    <div
+                      className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}
+                    >
                       <Icon className="w-6 h-6 text-white" />
                     </div>
 
@@ -284,10 +298,14 @@ export default function Links() {
                   to={item.href}
                   className={`w-full group relative block bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+                  <div
+                    className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}
+                  ></div>
 
                   <div className="relative flex items-center gap-4">
-                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                    <div
+                      className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}
+                    >
                       <Icon className="w-6 h-6 text-white" />
                     </div>
 
@@ -337,7 +355,8 @@ export default function Links() {
             </div>
 
             <p className="text-gray-700 dark:text-gray-300 font-inter mb-6">
-              Get the latest updates on our opening, early access to events, and exclusive content for Nashville's tech community.
+              Get the latest updates on our opening, early access to events, and
+              exclusive content for Nashville's tech community.
             </p>
 
             {/* Email Form */}
@@ -368,23 +387,30 @@ export default function Links() {
                   style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }}
                 />
                 <span className="relative">
-                  {status === "success" ? "You're on the list!" : status === "sending" ? "Adding…" : "Subscribe to Updates"}
+                  {status === "success"
+                    ? "You're on the list!"
+                    : status === "sending"
+                      ? "Adding…"
+                      : "Subscribe to Updates"}
                 </span>
               </button>
 
               {(status === "error" || status === "success") && message && (
-                <p className={`text-sm text-center ${
-                  status === "error"
-                    ? "text-red-600 dark:text-red-400"
-                    : "text-green-600 dark:text-green-400"
-                }`}>
+                <p
+                  className={`text-sm text-center ${
+                    status === "error"
+                      ? "text-red-600 dark:text-red-400"
+                      : "text-green-600 dark:text-green-400"
+                  }`}
+                >
                   {message}
                 </p>
               )}
             </form>
 
             <p className="text-xs text-gray-600 dark:text-gray-400 text-center mt-4">
-              By signing up, you agree to receive updates from TechBrew. We respect your privacy.
+              By signing up, you agree to receive updates from TechBrew. We
+              respect your privacy.
             </p>
           </div>
         </div>
