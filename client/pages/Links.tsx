@@ -205,21 +205,22 @@ export default function Links() {
         <div className="space-y-4 animate-in fade-in slide-in-from-bottom-6 duration-700 delay-450">
           {linkItems.map((item, index) => {
             const Icon = item.icon;
-            
-            if (item.external) {
+
+            if (item.action) {
+              // Handle special actions like modal opening
               return (
                 <button
                   key={index}
-                  onClick={() => handleLinkClick(item.href, item.external)}
+                  onClick={item.action}
                   className={`w-full group relative bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
                 >
                   <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
-                  
+
                   <div className="relative flex items-center gap-4">
                     <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
                       <Icon className="w-6 h-6 text-white" />
                     </div>
-                    
+
                     <div className="flex-1 text-left">
                       <h3 className="font-semibold text-gray-900 dark:text-gray-100 font-poppins text-base">
                         {item.title}
@@ -228,7 +229,34 @@ export default function Links() {
                         {item.description}
                       </p>
                     </div>
-                    
+
+                    <div className="w-5 h-5 flex-shrink-0"></div>
+                  </div>
+                </button>
+              );
+            } else if (item.external) {
+              return (
+                <button
+                  key={index}
+                  onClick={() => handleLinkClick(item.href, item.external)}
+                  className={`w-full group relative bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
+                >
+                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
+
+                  <div className="relative flex items-center gap-4">
+                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
+                      <Icon className="w-6 h-6 text-white" />
+                    </div>
+
+                    <div className="flex-1 text-left">
+                      <h3 className="font-semibold text-gray-900 dark:text-gray-100 font-poppins text-base">
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-gray-600 dark:text-gray-400 font-inter">
+                        {item.description}
+                      </p>
+                    </div>
+
                     <ExternalLink className="w-5 h-5 text-gray-400 dark:text-gray-500 group-hover:text-gray-600 dark:group-hover:text-gray-300 transition-colors flex-shrink-0" />
                   </div>
                 </button>
@@ -241,12 +269,12 @@ export default function Links() {
                   className={`w-full group relative block bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-4 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent`}
                 >
                   <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
-                  
+
                   <div className="relative flex items-center gap-4">
                     <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${item.color} flex items-center justify-center flex-shrink-0`}>
                       <Icon className="w-6 h-6 text-white" />
                     </div>
-                    
+
                     <div className="flex-1 text-left">
                       <h3 className="font-semibold text-gray-900 dark:text-gray-100 font-poppins text-base">
                         {item.title}
@@ -255,7 +283,7 @@ export default function Links() {
                         {item.description}
                       </p>
                     </div>
-                    
+
                     <div className="w-5 h-5 flex-shrink-0"></div>
                   </div>
                 </Link>
