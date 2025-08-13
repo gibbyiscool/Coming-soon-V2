@@ -24,7 +24,7 @@ export default function InvestorPortal() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
+    <div className="min-h-screen min-h-[100dvh] w-full bg-gradient-to-br from-techbrew-purple to-techbrew-teal dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
       <ThemeToggle />
       
       <div className="max-w-4xl mx-auto px-4 py-16">
