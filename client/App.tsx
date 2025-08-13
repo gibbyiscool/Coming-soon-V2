@@ -13,6 +13,7 @@ import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import InvestorPortal from "./pages/InvestorPortal";
 import Links from "./pages/Links";
+import CookieBanner from "./components/CookieBanner";
 
 const queryClient = new QueryClient();
 
