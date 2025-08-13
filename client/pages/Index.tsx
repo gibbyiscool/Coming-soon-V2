@@ -403,7 +403,7 @@ export default function Index() {
                     <Linkedin className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
-                    href="https://youtube.com/@techbrew"
+                    href="https://www.youtube.com/channel/UCBCEy5sg1oRHwDWMXMyhyhg"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -413,7 +413,7 @@ export default function Index() {
                     <Youtube className="w-5 h-5 md:w-6 md:h-6 text-gray-700 dark:text-gray-200" />
                   </a>
                   <a
-                    href="https://instagram.com/techbrew"
+                    href="https://www.instagram.com/techbrewlab"
                     role="listitem"
                     target="_blank"
                     rel="noopener noreferrer"
