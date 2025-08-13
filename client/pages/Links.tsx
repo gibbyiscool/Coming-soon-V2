@@ -302,6 +302,77 @@ export default function Links() {
           </p>
         </div>
       </div>
+
+      {/* Email Signup Modal */}
+      {showModal && (
+        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="bg-white/90 dark:bg-gray-800/90 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 shadow-2xl max-w-md w-full mx-4 animate-in fade-in slide-in-from-bottom-4 duration-300">
+            {/* Close Button */}
+            <div className="flex justify-between items-center mb-6">
+              <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 font-poppins">
+                Join Our Newsletter
+              </h2>
+              <button
+                onClick={() => setShowModal(false)}
+                className="p-2 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors focus:outline-none focus:ring-2 focus:ring-techbrew-teal"
+              >
+                <X className="w-5 h-5 text-gray-500 dark:text-gray-400" />
+              </button>
+            </div>
+
+            <p className="text-gray-700 dark:text-gray-300 font-inter mb-6">
+              Get the latest updates on our opening, early access to events, and exclusive content for Nashville's tech community.
+            </p>
+
+            {/* Email Form */}
+            <form onSubmit={handleEmailSubmit} className="space-y-4">
+              <div>
+                <label htmlFor="modal-email-input" className="sr-only">
+                  Email address for updates
+                </label>
+                <input
+                  id="modal-email-input"
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="Enter your email address"
+                  className="w-full rounded-xl bg-white/90 dark:bg-gray-800/50 px-4 py-3 outline-none text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 border border-gray-300/50 dark:border-gray-600/30 focus:border-techbrew-teal/70 dark:focus:border-techbrew-teal/50 transition-all duration-200 shadow-sm"
+                />
+              </div>
+
+              <button
+                type="submit"
+                disabled={status === "sending" || status === "success"}
+                className="w-full relative inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold text-white transition focus:outline-none focus:ring-2 focus:ring-techbrew-teal focus:ring-offset-2 focus:ring-offset-transparent disabled:opacity-60 transform hover:scale-105"
+                style={{ background: "#7A4AFF" }}
+              >
+                <span
+                  className="absolute inset-0 rounded-xl"
+                  style={{ boxShadow: "0 8px 24px rgba(122,74,255,0.35)" }}
+                />
+                <span className="relative">
+                  {status === "success" ? "You're on the list!" : status === "sending" ? "Adding…" : "Subscribe to Updates"}
+                </span>
+              </button>
+
+              {(status === "error" || status === "success") && message && (
+                <p className={`text-sm text-center ${
+                  status === "error"
+                    ? "text-red-600 dark:text-red-400"
+                    : "text-green-600 dark:text-green-400"
+                }`}>
+                  {message}
+                </p>
+              )}
+            </form>
+
+            <p className="text-xs text-gray-600 dark:text-gray-400 text-center mt-4">
+              By signing up, you agree to receive updates from TechBrew. We respect your privacy.
+            </p>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
