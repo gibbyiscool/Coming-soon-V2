@@ -8,6 +8,7 @@ import {
   Lock,
   UserX,
   AlertCircle,
+  Cookie,
 } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
