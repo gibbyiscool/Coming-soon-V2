@@ -146,7 +146,7 @@ This is a commercial project for TechBrew Lab. If you'd like to contribute or re
 
 ## 📜 License
 
-All rights reserved - TechBrew Lab
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
