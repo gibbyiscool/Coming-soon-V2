@@ -9,6 +9,9 @@ import {
   Instagram,
   Youtube,
   ArrowRight,
+  Rocket,
+  Shield,
+  Lightbulb,
 } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { EmailSignupRequest, EmailSignupResponse } from "@shared/api";
@@ -132,7 +135,7 @@ export default function Index() {
 
       {/* Hero Section with Logo */}
       <section
-        className="relative pt-28 md:pt-36 pb-14 md:pb-20 px-4"
+        className="relative pt-20 md:pt-28 pb-10 md:pb-14 px-4"
         aria-label="Hero section"
       >
         <div className="relative z-10 max-w-6xl mx-auto" id="main-content">
@@ -145,19 +148,19 @@ export default function Index() {
             />
           </div>
 
-          <div className="grid gap-8 md:grid-cols-12 md:gap-10 items-center">
+          <div className="grid gap-6 md:grid-cols-12 md:gap-8 items-center">
             {/* Left Side - Main Content */}
             <div className="md:col-span-7">
-              <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
+              <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 font-poppins animate-in fade-in slide-in-from-bottom-4 duration-700 delay-75 drop-shadow-lg">
                 Innovation Starts with a Sip
               </h1>
 
-              <p className="mt-4 md:mt-6 text-gray-700 dark:text-gray-200 text-lg md:text-xl max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
+              <p className="mt-3 md:mt-4 text-gray-700 dark:text-gray-200 text-base md:text-lg max-w-2xl font-inter animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 drop-shadow-md">
                 A collaborative space for IT pros, gamers, and digital creators
                 to connect, code, and caffeinate.
               </p>
 
-              <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
+              <div className="mt-6 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
                 {/* Email Signup Form with Glass Panel */}
                 <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-3 md:p-4 border border-gray-200/60 dark:border-gray-600/50 shadow-lg">
                   <form
@@ -229,7 +232,7 @@ export default function Index() {
             {/* Right Side - Now Brewing Soon Card */}
             <div className="md:col-span-5">
               <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-150">
-                <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 shadow-lg">
+                <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 shadow-lg">
                   <div className="flex items-center gap-3 text-gray-900 dark:text-gray-200">
                     <div className="w-8 h-8 bg-techbrew-teal/20 dark:bg-techbrew-teal/40 rounded-lg flex items-center justify-center">
                       <Coffee className="h-6 w-6 text-techbrew-teal" />
@@ -251,18 +254,18 @@ export default function Index() {
 
       {/* What We're Brewing Section - More Compact */}
       <section
-        className="relative py-12 md:py-16 px-4"
+        className="relative py-10 md:py-14 px-4"
         aria-label="Our services"
       >
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-12 text-center drop-shadow-lg">
+          <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-8 text-center drop-shadow-lg">
             What We're Brewing
           </h2>
 
           <div className="grid md:grid-cols-3 gap-6 md:gap-8" role="list">
             {/* Card 1 */}
             <div
-              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
+              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
               <div
@@ -271,7 +274,7 @@ export default function Index() {
               >
                 <Coffee className="w-7 h-7 md:w-8 md:h-8 text-techbrew-orange" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-3">
                 Specialty Coffee & Snacks
               </h3>
               <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
@@ -282,7 +285,7 @@ export default function Index() {
 
             {/* Card 2 */}
             <div
-              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
+              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
               <div
@@ -291,7 +294,7 @@ export default function Index() {
               >
                 <Code className="w-7 h-7 md:w-8 md:h-8 text-techbrew-teal" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-3">
                 Collaborative Tech Workspace
               </h3>
               <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
@@ -302,7 +305,7 @@ export default function Index() {
 
             {/* Card 3 */}
             <div
-              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
+              className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50 hover:bg-white/90 dark:hover:bg-gray-700/40 transition-all duration-300 transform hover:scale-105 focus-within:ring-2 focus-within:ring-techbrew-teal"
               role="listitem"
             >
               <div
@@ -311,7 +314,7 @@ export default function Index() {
               >
                 <Users className="w-7 h-7 md:w-8 md:h-8 text-techbrew-purple" />
               </div>
-              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4">
+              <h3 className="text-lg md:text-xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-3">
                 Events & Community
               </h3>
               <p className="text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base">
@@ -322,38 +325,168 @@ export default function Index() {
         </div>
       </section>
 
+      {/* Our Vision Section */}
+      <section className="relative py-10 md:py-14 px-4" aria-label="Our vision">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 drop-shadow-lg">
+              Our Vision
+            </h2>
+            <p className="mt-3 text-gray-700 dark:text-gray-200 font-inter max-w-3xl mx-auto">
+              Build Nashville's home for builders and creators—a place where
+              caffeine meets community, curiosity meets craft, and ideas turn
+              into launches.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50">
+              <div className="w-12 h-12 rounded-xl bg-techbrew-purple/20 dark:bg-techbrew-purple/40 flex items-center justify-center mb-4">
+                <Lightbulb className="w-6 h-6 text-techbrew-purple" />
+              </div>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100 mb-2">
+                Spark Innovation
+              </h3>
+              <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 font-inter">
+                Hands-on workshops, hack nights, and access to tools that help
+                you ship faster.
+              </p>
+            </div>
+            <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50">
+              <div className="w-12 h-12 rounded-xl bg-techbrew-teal/20 dark:bg-techbrew-teal/40 flex items-center justify-center mb-4">
+                <Shield className="w-6 h-6 text-techbrew-teal" />
+              </div>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100 mb-2">
+                Safe, Inclusive Space
+              </h3>
+              <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 font-inter">
+                Welcoming environment for all skill levels to learn and grow
+                together.
+              </p>
+            </div>
+            <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50">
+              <div className="w-12 h-12 rounded-xl bg-techbrew-orange/20 dark:bg-techbrew-orange/40 flex items-center justify-center mb-4">
+                <Rocket className="w-6 h-6 text-techbrew-orange" />
+              </div>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100 mb-2">
+                Launch Together
+              </h3>
+              <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 font-inter">
+                Community-led events and collabs that turn projects into
+                products.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Roadmap Timeline Section */}
+      <section className="relative py-10 md:py-14 px-4" aria-label="Roadmap timeline">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 drop-shadow-lg">
+              Roadmap
+            </h2>
+            <p className="mt-3 text-gray-700 dark:text-gray-200 font-inter max-w-2xl mx-auto">
+              A quick look at what's brewing next.
+            </p>
+          </div>
+          <ol className="relative border-l border-gray-300/60 dark:border-gray-700/60 max-w-3xl mx-auto">
+            <li className="mb-6 ml-6">
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-teal text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q4 '25</span>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Investor Portal</h3>
+              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Private portal live and onboarding early supporters.</p>
+            </li>
+            <li className="mb-6 ml-6">
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-purple text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q1 '26</span>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Location Scouting</h3>
+              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Identify and secure an ideal Nashville space.</p>
+            </li>
+            <li className="mb-6 ml-6">
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-orange text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q2 '26</span>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Buildout & Equipment</h3>
+              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Core cafe buildout, rigs, and workshop stations.</p>
+            </li>
+            <li className="ml-6">
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 ring-4 ring-white dark:ring-gray-900 text-[10px]">Q3 '26</span>
+              <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Grand Opening</h3>
+              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Doors open. Lattes steaming. LFG.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="relative py-10 md:py-14 px-4" aria-label="About TechBrew">
+        <div className="max-w-6xl mx-auto">
+          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50">
+            <div className="grid gap-6 md:grid-cols-12 md:gap-8 items-start">
+              <div className="md:col-span-7">
+                <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 drop-shadow-lg mb-3">
+                  About TechBrew
+                </h2>
+                <p className="text-gray-700 dark:text-gray-200 font-inter text-base md:text-lg">
+                  We're building a cafe for creators—a welcoming third place
+                  where you can code, game, learn, and launch with a community
+                  that loves the craft as much as you do.
+                </p>
+                <ul className="mt-4 space-y-2 text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base list-disc pl-5">
+                  <li>Weekly build nights and community events</li>
+                  <li>Powerful workstations and specialized tools</li>
+                  <li>Great coffee, better company</li>
+                </ul>
+              </div>
+              <div className="md:col-span-5">
+                <div className="bg-gradient-to-br from-techbrew-purple/30 via-techbrew-teal/20 to-techbrew-orange/20 dark:from-techbrew-purple/20 dark:via-techbrew-teal/15 dark:to-techbrew-orange/15 rounded-xl h-40 md:h-48 w-full flex items-center justify-center border border-gray-200/60 dark:border-gray-600/50">
+                  <span className="text-gray-800 dark:text-gray-200 font-poppins text-sm">More coming soon…</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Investor Section - Near Footer */}
       <section
-        className="relative py-12 md:py-16 px-4"
+        className="relative py-8 md:py-10 px-4"
         aria-label="Investor information"
       >
-        <div className="max-w-4xl mx-auto">
-          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-gray-200/60 dark:border-gray-600/50">
-            <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-4 drop-shadow-lg">
+        <div className="max-w-3xl mx-auto">
+          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-5 md:p-6 border border-gray-200/60 dark:border-gray-600/50">
+            <div className="text-center mb-6">
+              <h2 className="text-2xl md:text-3xl font-poppins font-bold text-gray-900 dark:text-gray-100 mb-2 drop-shadow-lg">
                 Investment Opportunities
               </h2>
-              <p className="text-lg text-gray-700 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
+              <p className="text-sm md:text-base text-gray-700 dark:text-gray-200 font-inter max-w-2xl mx-auto drop-shadow-md">
                 Interested in being part of Nashville's next great tech space?
                 We're exploring investment opportunities with qualified
                 partners.
               </p>
             </div>
 
-            <div className="text-center mb-6">
+            <div className="text-center mb-2">
               <Link
                 to="https://invest.techbrewlab.com"
-                className="inline-flex items-center gap-2 px-8 py-4 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-xl hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent"
+                className="inline-flex items-center gap-2 px-6 py-3 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-lg hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent text-sm md:text-base"
                 aria-label="Request access to investor portal"
               >
                 Request Investor Access
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
+              <div className="text-center mb-4">
+              <Link
+                to="https://1pager.techbrewlab.com"
+                className="inline-flex items-center gap-2 px-6 py-3 border-2 border-techbrew-orange text-techbrew-orange dark:text-techbrew-orange font-inter font-semibold rounded-lg hover:bg-techbrew-orange hover:text-white dark:hover:text-white transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-techbrew-orange focus:ring-offset-2 focus:ring-offset-transparent text-sm md:text-base"
+                aria-label="View our one-pager"
+              >
+                View One-Pager
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
 
             {/* Investment Disclaimer */}
-            <div className="bg-techbrew-orange/5 dark:bg-techbrew-orange/20 rounded-xl p-6 border border-techbrew-orange/20 dark:border-techbrew-orange/40">
-              <p className="text-sm text-gray-700 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
+            <div className="bg-techbrew-orange/5 dark:bg-techbrew-orange/20 rounded-xl p-4 border border-techbrew-orange/20 dark:border-techbrew-orange/40">
+              <p className="text-xs md:text-sm text-gray-700 dark:text-gray-300 font-inter leading-relaxed text-center drop-shadow-sm">
                 <strong className="text-gray-900 dark:text-gray-100">
                   Investment Disclaimer:
                 </strong>{" "}
@@ -370,9 +503,9 @@ export default function Index() {
       </section>
 
       {/* Footer - More Compact */}
-      <footer className="relative py-12 md:py-16 px-4" role="contentinfo">
+      <footer className="relative py-10 md:py-14 px-4" role="contentinfo">
         <div className="max-w-6xl mx-auto">
-          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-gray-200/60 dark:border-gray-600/50">
+          <div className="bg-white/80 dark:bg-gray-800/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-gray-200/60 dark:border-gray-600/50">
             {/* Logo */}
             <div className="text-center mb-8">
               <div className="flex items-center justify-center mb-4">
