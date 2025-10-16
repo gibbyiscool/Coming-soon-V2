@@ -242,7 +242,7 @@ export default function Index() {
                     </h3>
                   </div>
                   <p className="mt-3 text-gray-700 dark:text-gray-300 font-inter drop-shadow-sm">
-                    Minimal fluff. Maximum signal. Clean design, powerful
+                    Minimal fluff. Maximum impact. Clean design, powerful
                     workstations, and events worth showing up for.
                   </p>
                 </div>
@@ -392,22 +392,22 @@ export default function Index() {
           </div>
           <ol className="relative border-l border-gray-300/60 dark:border-gray-700/60 max-w-3xl mx-auto">
             <li className="mb-6 ml-6">
-              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-teal text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q4 '25</span>
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-gray-600 text-gray-900 dark:text-white ring-2 dark:ring-4 ring-gray-600 dark:ring-gray-900 text-[10px]">Q3 '25</span>
               <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Investor Portal</h3>
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Private portal live and onboarding early supporters.</p>
             </li>
             <li className="mb-6 ml-6">
-              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-purple text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q1 '26</span>
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-purple text-white ring-2 dark:ring-4 ring-gray-600 dark:ring-gray-900 text-[10px]">Q4 '25</span>
               <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Location Scouting</h3>
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Identify and secure an ideal Nashville space.</p>
             </li>
             <li className="mb-6 ml-6">
-              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-orange text-white ring-4 ring-white dark:ring-gray-900 text-[10px]">Q2 '26</span>
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-techbrew-orange text-white ring-2 dark:ring-4 ring-gray-600 dark:ring-gray-900 text-[10px]">Q1 '26</span>
               <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Buildout & Equipment</h3>
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Core cafe buildout, rigs, and workshop stations.</p>
             </li>
             <li className="ml-6">
-              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 ring-4 ring-white dark:ring-gray-900 text-[10px]">Q3 '26</span>
+              <span className="absolute -left-4 flex h-8 w-8 items-center justify-center rounded-full bg-gray-600 dark:bg-gray-100 text-white dark:text-gray-900 ring-2 dark:ring-4 ring-gray-600 dark:ring-gray-900 text-[10px]">Q2 '26</span>
               <h3 className="font-poppins font-semibold text-gray-900 dark:text-gray-100">Grand Opening</h3>
               <p className="text-sm text-gray-700 dark:text-gray-300 font-inter">Doors open. Lattes steaming. LFG.</p>
             </li>
@@ -425,13 +425,13 @@ export default function Index() {
                   About TechBrew
                 </h2>
                 <p className="text-gray-700 dark:text-gray-200 font-inter text-base md:text-lg">
-                  We're building a cafe for creators—a welcoming third place
-                  where you can code, game, learn, and launch with a community
+                  We're building a cafe for creators, a welcoming third place
+                  where you can code, game, learn, and innovate with a community
                   that loves the craft as much as you do.
                 </p>
                 <ul className="mt-4 space-y-2 text-gray-700 dark:text-gray-300 font-inter text-sm md:text-base list-disc pl-5">
                   <li>Weekly build nights and community events</li>
-                  <li>Powerful workstations and specialized tools</li>
+                  <li>Specialized tools and supportive community</li>
                   <li>Great coffee, better company</li>
                 </ul>
               </div>
